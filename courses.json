@@ -1,6 +1,22 @@
 [
   {
-    "name": "BAC101 - C2",
+    "name": "BAC101 (جميع الأساتذة)",
+    "term": "F25",
+    "program": "BAIT",
+    "course": "BAC101",
+    "tutor": "ALL",
+    "class": "ALL"
+  },
+  {
+    "name": "IIS202 (جميع الأساتذة)",
+    "term": "F25",
+    "program": "BAIT",
+    "course": "IIS202",
+    "tutor": "ALL",
+    "class": "ALL"
+  },
+  {
+    "name": "مادة محددة بصف وأستاذ",
     "term": "F25",
     "program": "BAIT",
     "course": "BAC101",
