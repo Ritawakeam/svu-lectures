@@ -1,80 +1,1730 @@
 {
-  "updated_at": "2026-12-29 19:31 UTC",
+  "updated_at": "2026-12-29 20:14 UTC",
   "lectures": [
     {
-      "course": "BAC101 - C2",
-      "title": "S15 - 12-12-2026 16:00",
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S14 | C10 | t_nalwadi | 22-11-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2198889/BAIT_BAC101_C10_F25_S14_20261122220850632.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S13 | C10 | t_nalwadi | 15-11-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2195674/BAIT_BAC101_C10_F25_S13_20261115200818685.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S12 | C10 | t_nalwadi | 08-11-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2192057/BAIT_BAC101_C10_F25_S12_20261109052607987.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S11 | C10 | t_nalwadi | 03-11-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2188935/BAIT_BAC101_C10_F25_S11_20261103202849932.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S10 | C10 | t_nalwadi | 01-11-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2187757/BAIT_BAC101_C10_F25_S10_20261101200658796.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S9 | C10 | t_nalwadi | 25-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2183447/BAIT_BAC101_C10_F25_S9_20261026080450969.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S8 | C10 | t_nalwadi | 20-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2180345/BAIT_BAC101_C10_F25_S8_20261021072929761.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S7 | C10 | t_nalwadi | 18-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2179300/BAIT_BAC101_C10_F25_S7_20261019121007708.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S6 | C10 | t_nalwadi | 13-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2175654/BAIT_BAC101_C10_F25_S6_20261013211005438.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S5 | C10 | t_nalwadi | 11-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2174345/BAIT_BAC101_C10_F25_S5_20261013085341207.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S4 | C10 | t_nalwadi | 06-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2171408/BAIT_BAC101_C10_F25_S4_20261006210916710.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S3 | C10 | t_nalwadi | 04-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2170174/BAIT_BAC101_C10_F25_S3_20261005102617894.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S2 | C10 | t_nalwadi | 29-09-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2167424/BAIT_BAC101_C10_F25_S2_20260930192022439.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S1 | C10 | t_nalwadi | 27-09-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2166438/BAIT_BAC101_C10_F25_S1_2026092721212597.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S14 | C16 | t_nalwadi | 22-11-2026 20:00",
+      "url": "http://sessions.svuonline.org/files/2198890/BAIT_BAC101_C16_F25_S14_2026112222090207.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S13 | C16 | t_nalwadi | 15-11-2026 20:00",
+      "url": "http://sessions.svuonline.org/files/2195675/BAIT_BAC101_C16_F25_S13_20261115220639497.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S12 | C16 | t_nalwadi | 08-11-2026 20:00",
+      "url": "http://sessions.svuonline.org/files/2192058/BAIT_BAC101_C16_F25_S12_20261109052547237.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S11 | C16 | t_nalwadi | 03-11-2026 20:00",
+      "url": "http://sessions.svuonline.org/files/2188937/BAIT_BAC101_C16_F25_S11_20261103220825166.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S10 | C16 | t_nalwadi | 01-11-2026 20:00",
+      "url": "http://sessions.svuonline.org/files/2187758/BAIT_BAC101_C16_F25_S10_20261101220626764.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S9 | C16 | t_nalwadi | 25-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2183446/BAIT_BAC101_C16_F25_S9_20261026080513219.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S8 | C16 | t_nalwadi | 20-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2180346/BAIT_BAC101_C16_F25_S8_20261021073216777.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S7 | C16 | t_nalwadi | 18-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2179301/BAIT_BAC101_C16_F25_S7_20261019121242349.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S6 | C16 | t_nalwadi | 13-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2175655/BAIT_BAC101_C16_F25_S6_20261013230826953.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S5 | C16 | t_nalwadi | 11-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2174346/BAIT_BAC101_C16_F25_S5_20261013085553676.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S4 | C16 | t_nalwadi | 06-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2171409/BAIT_BAC101_C16_F25_S4_20261006230656147.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S3 | C16 | t_nalwadi | 04-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2170175/BAIT_BAC101_C16_F25_S3_20261005102742473.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S2 | C16 | t_nalwadi | 29-09-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2167425/BAIT_BAC101_C16_F25_S2_20260930192153439.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S15 | C2 | t_nalwadi | 12-12-2026 16:00",
       "url": "http://sessions.svuonline.org/files/2209950/BAIT_BAC101_C2_F25_S15_20261213150942805.lrec"
     },
     {
-      "course": "BAC101 - C2",
-      "title": "S14 - 22-11-2026 16:00",
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S14 | C2 | t_nalwadi | 22-11-2026 16:00",
       "url": "http://sessions.svuonline.org/files/2198888/BAIT_BAC101_C2_F25_S14_2026112222074254.lrec"
     },
     {
-      "course": "BAC101 - C2",
-      "title": "S13 - 15-11-2026 16:00",
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S13 | C2 | t_nalwadi | 15-11-2026 16:00",
       "url": "http://sessions.svuonline.org/files/2195673/BAIT_BAC101_C2_F25_S13_20261115184421513.lrec"
     },
     {
-      "course": "BAC101 - C2",
-      "title": "S12 - 08-11-2026 16:00",
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S12 | C2 | t_nalwadi | 08-11-2026 16:00",
       "url": "http://sessions.svuonline.org/files/2192056/BAIT_BAC101_C2_F25_S12_20261109052104971.lrec"
     },
     {
-      "course": "BAC101 - C2",
-      "title": "S11 - 03-11-2026 16:00",
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S11 | C2 | t_nalwadi | 03-11-2026 16:00",
       "url": "http://sessions.svuonline.org/files/2188933/BAIT_BAC101_C2_F25_S11_20261103181052541.lrec"
     },
     {
-      "course": "BAC101 - C2",
-      "title": "S10 - 01-11-2026 16:00",
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S10 | C2 | t_nalwadi | 01-11-2026 16:00",
       "url": "http://sessions.svuonline.org/files/2187756/BAIT_BAC101_C2_F25_S10_20261101180959546.lrec"
     },
     {
-      "course": "BAC101 - C2",
-      "title": "S9 - 25-10-2026 15:00",
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S9 | C2 | t_nalwadi | 25-10-2026 15:00",
       "url": "http://sessions.svuonline.org/files/2183445/BAIT_BAC101_C2_F25_S9_20261026080145125.lrec"
     },
     {
-      "course": "BAC101 - C2",
-      "title": "S8 - 20-10-2026 15:00",
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S8 | C2 | t_nalwadi | 20-10-2026 15:00",
       "url": "http://sessions.svuonline.org/files/2180344/BAIT_BAC101_C2_F25_S8_20261021071546105.lrec"
     },
     {
-      "course": "BAC101 - C2",
-      "title": "S7 - 18-10-2026 15:00",
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S7 | C2 | t_nalwadi | 18-10-2026 15:00",
       "url": "http://sessions.svuonline.org/files/2179299/BAIT_BAC101_C2_F25_S7_20261019120744427.lrec"
     },
     {
-      "course": "BAC101 - C2",
-      "title": "S6 - 13-10-2026 15:00",
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S6 | C2 | t_nalwadi | 13-10-2026 15:00",
       "url": "http://sessions.svuonline.org/files/2175904/BAIT_BAC101_C2_F25_S6_20261013191122134.lrec"
     },
     {
-      "course": "BAC101 - C2",
-      "title": "S5 - 11-10-2026 15:00",
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S5 | C2 | t_nalwadi | 11-10-2026 15:00",
       "url": "http://sessions.svuonline.org/files/2174344/BAIT_BAC101_C2_F25_S5_20261013085148879.lrec"
     },
     {
-      "course": "BAC101 - C2",
-      "title": "S4 - 06-10-2026 15:00",
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S4 | C2 | t_nalwadi | 06-10-2026 15:00",
       "url": "http://sessions.svuonline.org/files/2171406/BAIT_BAC101_C2_F25_S4_20261006192834770.lrec"
     },
     {
-      "course": "BAC101 - C2",
-      "title": "S3 - 04-10-2026 15:00",
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S3 | C2 | t_nalwadi | 04-10-2026 15:00",
       "url": "http://sessions.svuonline.org/files/2170173/BAIT_BAC101_C2_F25_S3_20261005102435816.lrec"
     },
     {
-      "course": "BAC101 - C2",
-      "title": "S2 - 29-09-2026 15:00",
-      "url": "http://sessions.svuonline.org/files/2167423/BAIT_BAC101_C2_F25_S2_20260930191836986.lrec"
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S1 | C2 | t_nalwadi | 27-09-2026 15:00",
+      "url": "http://sessions.svuonline.org/files/2166437/BAIT_BAC101_C2_F25_S1_20260927190935167.lrec"
     },
     {
-      "course": "BAC101 - C2",
-      "title": "S1 - 27-09-2026 15:00",
-      "url": "http://sessions.svuonline.org/files/2166437/BAIT_BAC101_C2_F25_S1_20260927190935167.lrec"
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S5 | C11 | t_bshhehadat | 20-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2180653/BAIT_BAC101_C11_F25_S5_20261020230124364.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S4 | C11 | t_bshhehadat | 19-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2180072/BAIT_BAC101_C11_F25_S4_20261019231356462.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S3 | C11 | t_bshhehadat | 13-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2176094/BAIT_BAC101_C11_F25_S3_20261014005739844.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S2 | C11 | t_bshhehadat | 06-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2171857/BAIT_BAC101_C11_F25_S2_20261006220357225.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S1 | C11 | t_bshhehadat | 05-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2171292/BAIT_BAC101_C11_F25_S1_20261005230121482.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S5 | C21 | t_bshhehadat | 21-10-2026 15:00",
+      "url": "http://sessions.svuonline.org/files/2181354/BAIT_BAC101_C21_F25_S5_20261022002921929.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S4 | C21 | t_bshhehadat | 21-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2181324/BAIT_BAC101_C21_F25_S4_2026102200312886.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S3 | C21 | t_bshhehadat | 14-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2176870/BAIT_BAC101_C21_F25_S3_2026101422534617.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S2 | C21 | t_bshhehadat | 10-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2174218/BAIT_BAC101_C21_F25_S2_20261010230048408.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S1 | C21 | t_bshhehadat | 07-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2172599/BAIT_BAC101_C21_F25_S1_2026100808360548.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S16 | C15 | t_ialadi | 30-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2202842/BAIT_BAC101_C15_F25_S16_20261130175020310.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S15 | C15 | t_ialadi | 29-11-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2202735/BAIT_BAC101_C15_F25_S15_20261129195340879.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S14 | C15 | t_ialadi | 19-11-2026 14:00",
+      "url": "http://sessions.svuonline.org/files/2196996/BAIT_BAC101_C15_F25_S14_20261119180322199.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S12 | C15 | t_ialadi | 15-11-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2195012/BAIT_BAC101_C15_F25_S12_20261115195415263.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S11 | C15 | t_ialadi | 13-11-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2193279/BAIT_BAC101_C15_F25_S11_20261113195018671.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S10 | C15 | t_ialadi | 07-11-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2191654/BAIT_BAC101_C15_F25_S10_20261107195944748.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S9 | C15 | t_ialadi | 10-11-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2191192/BAIT_BAC101_C15_F25_S9_20261110195428346.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S6 | C15 | t_ialadi | 30-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2184920/BAIT_BAC101_C15_F25_S6_20261030195612227.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S5 | C15 | t_ialadi | 27-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2182553/BAIT_BAC101_C15_F25_S5_20261027205750403.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S4 | C15 | t_ialadi | 23-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2180773/BAIT_BAC101_C15_F25_S4_20261023232947999.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S3 | C15 | t_ialadi | 20-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2178179/BAIT_BAC101_C15_F25_S3_20261020230346895.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S2 | C15 | t_ialadi | 16-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2176634/BAIT_BAC101_C15_F25_S2_20261016205612914.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S1 | C15 | t_ialadi | 09-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2170773/BAIT_BAC101_C15_F25_S1_2026101522331004.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S14 | C19 | t_ialadi | 29-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2201432/BAIT_BAC101_C19_F25_S14_20261129175019895.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S13 | C19 | t_ialadi | 26-11-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2199536/BAIT_BAC101_C19_F25_S13_20261127052716852.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S12 | C19 | t_ialadi | 23-11-2026 14:00",
+      "url": "http://sessions.svuonline.org/files/2198209/BAIT_BAC101_C19_F25_S12_20261123165228928.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S11 | C19 | t_ialadi | 15-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2195011/BAIT_BAC101_C19_F25_S11_20261115195228419.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S10 | C19 | t_ialadi | 13-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2192272/BAIT_BAC101_C19_F25_S10_20261113195144687.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S9 | C19 | t_ialadi | 08-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2191150/BAIT_BAC101_C19_F25_S9_20261108211326280.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S8 | C19 | t_ialadi | 06-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2188126/BAIT_BAC101_C19_F25_S8_20261107050541417.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S7 | C19 | t_ialadi | 01-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2186886/BAIT_BAC101_C19_F25_S7_20261101180808874.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S6 | C19 | t_ialadi | 30-10-2026 15:00",
+      "url": "http://sessions.svuonline.org/files/2183553/BAIT_BAC101_C19_F25_S6_20261030185418196.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S5 | C19 | t_ialadi | 25-10-2026 15:00",
+      "url": "http://sessions.svuonline.org/files/2182371/BAIT_BAC101_C19_F25_S5_20261025185347213.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S4 | C19 | t_ialadi | 23-10-2026 15:00",
+      "url": "http://sessions.svuonline.org/files/2179375/BAIT_BAC101_C19_F25_S4_20261023184925964.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S3 | C19 | t_ialadi | 18-10-2026 15:00",
+      "url": "http://sessions.svuonline.org/files/2178085/BAIT_BAC101_C19_F25_S3_20261018185100366.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S2 | C19 | t_ialadi | 16-10-2026 15:00",
+      "url": "http://sessions.svuonline.org/files/2176641/BAIT_BAC101_C19_F25_S2_20261016210218633.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S14 | C20 | t_ialadi | 29-11-2026 14:00",
+      "url": "http://sessions.svuonline.org/files/2201438/BAIT_BAC101_C20_F25_S14_2026112917490004.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S13 | C20 | t_ialadi | 26-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2199534/BAIT_BAC101_C20_F25_S13_20261126181400476.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S12 | C20 | t_ialadi | 23-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2198219/BAIT_BAC101_C20_F25_S12_20261123180022279.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S11 | C20 | t_ialadi | 16-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2194246/BAIT_BAC101_C20_F25_S11_20261116175119181.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S10 | C20 | t_ialadi | 12-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2192768/BAIT_BAC101_C20_F25_S10_20261112175807548.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S9 | C20 | t_ialadi | 09-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2190521/BAIT_BAC101_C20_F25_S9_2026110921271100.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S8 | C20 | t_ialadi | 05-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2188705/BAIT_BAC101_C20_F25_S8_20261105175213160.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S7 | C20 | t_ialadi | 02-11-2026 15:00",
+      "url": "http://sessions.svuonline.org/files/2186200/BAIT_BAC101_C20_F25_S7_20261102175704753.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S6 | C20 | t_ialadi | 29-10-2026 15:00",
+      "url": "http://sessions.svuonline.org/files/2184129/BAIT_BAC101_C20_F25_S6_20261029225834953.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S5 | C20 | t_ialadi | 26-10-2026 15:00",
+      "url": "http://sessions.svuonline.org/files/2181771/BAIT_BAC101_C20_F25_S5_20261026185657747.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S4 | C20 | t_ialadi | 22-10-2026 15:00",
+      "url": "http://sessions.svuonline.org/files/2179967/BAIT_BAC101_C20_F25_S4_20261022191213912.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S3 | C20 | t_ialadi | 19-10-2026 15:00",
+      "url": "http://sessions.svuonline.org/files/2178210/BAIT_BAC101_C20_F25_S3_20261019192822920.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S2 | C20 | t_ialadi | 15-10-2026 15:00",
+      "url": "http://sessions.svuonline.org/files/2176631/BAIT_BAC101_C20_F25_S2_20261015220058989.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S12 | C5 | t_mshahen | 27-11-2026 14:00",
+      "url": "http://sessions.svuonline.org/files/2198671/BAIT_BAC101_C5_F25_S12_20261127160131663.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S11 | C5 | t_mshahen | 21-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2198154/BAIT_BAC101_C5_F25_S11_2026112115532725.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S10 | C5 | t_mshahen | 21-11-2026 12:00",
+      "url": "http://sessions.svuonline.org/files/2198150/BAIT_BAC101_C5_F25_S10_20261121135212712.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S9 | C5 | t_mshahen | 14-11-2026 14:00",
+      "url": "http://sessions.svuonline.org/files/2195215/BAIT_BAC101_C5_F25_S9_20261114171818250.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S8 | C5 | t_mshahen | 14-11-2026 12:00",
+      "url": "http://sessions.svuonline.org/files/2194130/BAIT_BAC101_C5_F25_S8_20261114135645986.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S7 | C5 | t_mshahen | 07-11-2026 12:00",
+      "url": "http://sessions.svuonline.org/files/2191081/BAIT_BAC101_C5_F25_S7_20261107135143208.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S6 | C5 | t_mshahen | 31-10-2026 11:00",
+      "url": "http://sessions.svuonline.org/files/2185971/BAIT_BAC101_C5_F25_S6_20261031140400287.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S5 | C5 | t_mshahen | 24-10-2026 11:00",
+      "url": "http://sessions.svuonline.org/files/2182823/BAIT_BAC101_C5_F25_S5_20261024145757472.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S4 | C5 | t_mshahen | 17-10-2026 11:00",
+      "url": "http://sessions.svuonline.org/files/2176688/BAIT_BAC101_C5_F25_S4_20261017145319623.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S3 | C5 | t_mshahen | 10-10-2026 11:00",
+      "url": "http://sessions.svuonline.org/files/2172865/BAIT_BAC101_C5_F25_S3_2026101015025957.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S2 | C5 | t_mshahen | 03-10-2026 11:00",
+      "url": "http://sessions.svuonline.org/files/2169845/BAIT_BAC101_C5_F25_S2_20261003183459466.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S1 | C5 | t_mshahen | 26-09-2026 11:00",
+      "url": "http://sessions.svuonline.org/files/2165697/BAIT_BAC101_C5_F25_S1_20260926145943603.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S12 | C6 | t_mshahen | 27-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2198672/BAIT_BAC101_C6_F25_S12_20261127160131116.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S11 | C6 | t_mshahen | 21-11-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2198155/BAIT_BAC101_C6_F25_S11_20261121155332196.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S10 | C6 | t_mshahen | 21-11-2026 14:00",
+      "url": "http://sessions.svuonline.org/files/2198151/BAIT_BAC101_C6_F25_S10_20261121135232509.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S9 | C6 | t_mshahen | 14-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2195233/BAIT_BAC101_C6_F25_S9_20261114172113672.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S8 | C6 | t_mshahen | 14-11-2026 14:00",
+      "url": "http://sessions.svuonline.org/files/2195232/BAIT_BAC101_C6_F25_S8_20261114172059735.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S7 | C6 | t_mshahen | 07-11-2026 14:00",
+      "url": "http://sessions.svuonline.org/files/2191082/BAIT_BAC101_C6_F25_S7_20261107160347395.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S6 | C6 | t_mshahen | 31-10-2026 13:00",
+      "url": "http://sessions.svuonline.org/files/2185972/BAIT_BAC101_C6_F25_S6_20261031161408162.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S5 | C6 | t_mshahen | 24-10-2026 13:00",
+      "url": "http://sessions.svuonline.org/files/2182824/BAIT_BAC101_C6_F25_S5_20261024170029550.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S4 | C6 | t_mshahen | 17-10-2026 13:00",
+      "url": "http://sessions.svuonline.org/files/2176689/BAIT_BAC101_C6_F25_S4_20261017215746332.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S3 | C6 | t_mshahen | 10-10-2026 13:00",
+      "url": "http://sessions.svuonline.org/files/2172866/BAIT_BAC101_C6_F25_S3_20261010170443963.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S2 | C6 | t_mshahen | 03-10-2026 13:00",
+      "url": "http://sessions.svuonline.org/files/2168443/BAIT_BAC101_C6_F25_S2_20261003165113700.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S14 | C12 | t_mbannoud | 06-12-2026 12:00",
+      "url": "http://sessions.svuonline.org/files/2206637/BAIT_BAC101_C12_F25_S14_20261206134724829.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S13 | C12 | t_mbannoud | 29-11-2026 12:00",
+      "url": "http://sessions.svuonline.org/files/2200860/BAIT_BAC101_C12_F25_S13_20261129141815968.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S12 | C12 | t_mbannoud | 22-11-2026 12:00",
+      "url": "http://sessions.svuonline.org/files/2197596/BAIT_BAC101_C12_F25_S12_20261122140255671.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S11 | C12 | t_mbannoud | 15-11-2026 12:00",
+      "url": "http://sessions.svuonline.org/files/2194998/BAIT_BAC101_C12_F25_S11_20261115141143495.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S10 | C12 | t_mbannoud | 08-11-2026 12:00",
+      "url": "http://sessions.svuonline.org/files/2191392/BAIT_BAC101_C12_F25_S10_20261108140227225.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S9 | C12 | t_mbannoud | 01-11-2026 12:00",
+      "url": "http://sessions.svuonline.org/files/2187885/BAIT_BAC101_C12_F25_S9_20261101135510281.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S8 | C12 | t_mbannoud | 26-10-2026 09:00",
+      "url": "http://sessions.svuonline.org/files/2183421/BAIT_BAC101_C12_F25_S8_20261026130326648.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S7 | C12 | t_mbannoud | 25-10-2026 11:00",
+      "url": "http://sessions.svuonline.org/files/2181939/BAIT_BAC101_C12_F25_S7_20261025145931556.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S6 | C12 | t_mbannoud | 18-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2179268/BAIT_BAC101_C12_F25_S6_20261018210443456.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S5 | C12 | t_mbannoud | 18-10-2026 11:00",
+      "url": "http://sessions.svuonline.org/files/2178285/BAIT_BAC101_C12_F25_S5_20261018150557319.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S4 | C12 | t_mbannoud | 12-10-2026 09:00",
+      "url": "http://sessions.svuonline.org/files/2174592/BAIT_BAC101_C12_F25_S4_20261012133213888.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S2 | C12 | t_mbannoud | 04-10-2026 11:00",
+      "url": "http://sessions.svuonline.org/files/2169874/BAIT_BAC101_C12_F25_S2_20261004145729495.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S1 | C12 | t_mbannoud | 27-09-2026 11:00",
+      "url": "http://sessions.svuonline.org/files/2165050/BAIT_BAC101_C12_F25_S1_20260928132639434.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S12 | C13 | t_oalkhayat | 19-11-2026 08:00",
+      "url": "http://sessions.svuonline.org/files/2197488/BAIT_BAC101_C13_F25_S12_2026120120434384.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S11 | C13 | t_oalkhayat | 19-11-2026 06:00",
+      "url": "http://sessions.svuonline.org/files/2197487/BAIT_BAC101_C13_F25_S11_2026120120403006.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S10 | C13 | t_oalkhayat | 17-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2196797/BAIT_BAC101_C13_F25_S10_20261201203447881.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S9 | C13 | t_oalkhayat | 11-11-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2193840/BAIT_BAC101_C13_F25_S9_20261112102613442.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S8 | C13 | t_oalkhayat | 11-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2193838/BAIT_BAC101_C13_F25_S8_20261112102602129.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S7 | C13 | t_oalkhayat | 06-11-2026 08:00",
+      "url": "http://sessions.svuonline.org/files/2190717/BAIT_BAC101_C13_F25_S7_20261113072400200.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S6 | C13 | t_oalkhayat | 04-11-2026 14:00",
+      "url": "http://sessions.svuonline.org/files/2189813/BAIT_BAC101_C13_F25_S6_20261104233114367.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S5 | C13 | t_oalkhayat | 28-10-2026 15:00",
+      "url": "http://sessions.svuonline.org/files/2185694/BAIT_BAC101_C13_F25_S5_20261104231855727.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S4 | C13 | t_oalkhayat | 21-10-2026 15:00",
+      "url": "http://sessions.svuonline.org/files/2181164/BAIT_BAC101_C13_F25_S4_20261023112041940.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S3 | C13 | t_oalkhayat | 14-10-2026 15:00",
+      "url": "http://sessions.svuonline.org/files/2176665/BAIT_BAC101_C13_F25_S3_20261018232116518.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S2 | C13 | t_oalkhayat | 07-10-2026 15:00",
+      "url": "http://sessions.svuonline.org/files/2172611/BAIT_BAC101_C13_F25_S2_2026101823221634.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S1 | C13 | t_oalkhayat | 02-10-2026 07:00",
+      "url": "http://sessions.svuonline.org/files/2168879/BAIT_BAC101_C13_F25_S1_2026100212031200.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S12 | C14 | t_oalkhayat | 18-11-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2197319/BAIT_BAC101_C14_F25_S12_20261201204428209.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S11 | C14 | t_oalkhayat | 18-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2197318/BAIT_BAC101_C14_F25_S11_20261201204833412.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S10 | C14 | t_oalkhayat | 17-11-2026 20:00",
+      "url": "http://sessions.svuonline.org/files/2196849/BAIT_BAC101_C14_F25_S10_20261201204422974.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S9 | C14 | t_oalkhayat | 12-11-2026 06:00",
+      "url": "http://sessions.svuonline.org/files/2194041/BAIT_BAC101_C14_F25_S9_20261112095539192.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S8 | C14 | t_oalkhayat | 11-11-2026 06:00",
+      "url": "http://sessions.svuonline.org/files/2193843/BAIT_BAC101_C14_F25_S8_20261112095131473.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S7 | C14 | t_oalkhayat | 06-11-2026 20:00",
+      "url": "http://sessions.svuonline.org/files/2191273/BAIT_BAC101_C14_F25_S7_20261112095450239.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S6 | C14 | t_oalkhayat | 04-11-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2190066/BAIT_BAC101_C14_F25_S6_20261104233218977.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S5 | C14 | t_oalkhayat | 28-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2185695/BAIT_BAC101_C14_F25_S5_20261104232753305.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S4 | C14 | t_oalkhayat | 21-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2181334/BAIT_BAC101_C14_F25_S4_20261023112542425.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S3 | C14 | t_oalkhayat | 14-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2176666/BAIT_BAC101_C14_F25_S3_20261018232222706.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S2 | C14 | t_oalkhayat | 07-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2172516/BAIT_BAC101_C14_F25_S2_20261018232224612.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S11 | C4 | t_obitar | 14-11-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2195348/BAIT_BAC101_C4_F25_S11_20261114205758360.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S10 | C4 | t_obitar | 07-11-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2191682/BAIT_BAC101_C4_F25_S10_20261107205234623.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S9 | C4 | t_obitar | 02-11-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2188762/BAIT_BAC101_C4_F25_S9_20261102212652597.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S8 | C4 | t_obitar | 31-10-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2187552/BAIT_BAC101_C4_F25_S8_20261031205216293.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S7 | C4 | t_obitar | 29-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2186281/BAIT_BAC101_C4_F25_S7_20261029223705859.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S6 | C4 | t_obitar | 26-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2184231/BAIT_BAC101_C4_F25_S6_2026102622031903.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S5 | C4 | t_obitar | 25-10-2026 11:00",
+      "url": "http://sessions.svuonline.org/files/2183476/BAIT_BAC101_C4_F25_S5_20261025181741556.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S4 | C4 | t_obitar | 12-10-2026 15:00",
+      "url": "http://sessions.svuonline.org/files/2175342/BAIT_BAC101_C4_F25_S4_20261012222946635.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S3 | C4 | t_obitar | 10-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2174200/BAIT_BAC101_C4_F25_S3_20261010215453345.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S2 | C4 | t_obitar | 05-10-2026 13:00",
+      "url": "http://sessions.svuonline.org/files/2171152/BAIT_BAC101_C4_F25_S2_20261005215447842.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S1 | C4 | t_obitar | 03-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2169996/BAIT_BAC101_C4_F25_S1_20261003210506961.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S11 | C9 | t_obitar | 14-11-2026 20:00",
+      "url": "http://sessions.svuonline.org/files/2195359/BAIT_BAC101_C9_F25_S11_20261114205715188.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S10 | C9 | t_obitar | 07-11-2026 20:00",
+      "url": "http://sessions.svuonline.org/files/2191720/BAIT_BAC101_C9_F25_S10_20261107205132732.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S9 | C9 | t_obitar | 02-11-2026 20:00",
+      "url": "http://sessions.svuonline.org/files/2188788/BAIT_BAC101_C9_F25_S9_20261102212418597.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S8 | C9 | t_obitar | 31-10-2026 20:00",
+      "url": "http://sessions.svuonline.org/files/2187582/BAIT_BAC101_C9_F25_S8_20261031205120277.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S7 | C9 | t_obitar | 29-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2186332/BAIT_BAC101_C9_F25_S7_20261029223802953.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S6 | C9 | t_obitar | 26-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2184182/BAIT_BAC101_C9_F25_S6_20261026220443253.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S5 | C9 | t_obitar | 24-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2183073/BAIT_BAC101_C9_F25_S5_20261024215926598.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S4 | C9 | t_obitar | 17-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2178817/BAIT_BAC101_C9_F25_S4_2026101722202620.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S3 | C9 | t_obitar | 10-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2174220/BAIT_BAC101_C9_F25_S3_20261010215131236.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S2 | C9 | t_obitar | 05-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2171210/BAIT_BAC101_C9_F25_S2_20261005215553920.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S11 | C17 | t_ralghussein | 08-12-2026 20:00",
+      "url": "http://sessions.svuonline.org/files/2201410/BAIT_BAC101_C17_F25_S11_20261208215237724.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S10 | C17 | t_ralghussein | 01-12-2026 20:00",
+      "url": "http://sessions.svuonline.org/files/2201408/BAIT_BAC101_C17_F25_S10_20261201220523756.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S9 | C17 | t_ralghussein | 24-11-2026 20:00",
+      "url": "http://sessions.svuonline.org/files/2197514/BAIT_BAC101_C17_F25_S9_20261124215924347.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S8 | C17 | t_ralghussein | 17-11-2026 20:00",
+      "url": "http://sessions.svuonline.org/files/2194405/BAIT_BAC101_C17_F25_S8_20261117220000505.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S7 | C17 | t_ralghussein | 10-11-2026 20:00",
+      "url": "http://sessions.svuonline.org/files/2190257/BAIT_BAC101_C17_F25_S7_20261110221744221.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S6 | C17 | t_ralghussein | 03-11-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2186403/BAIT_BAC101_C17_F25_S6_20261103230300925.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S5 | C17 | t_ralghussein | 27-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2182379/BAIT_BAC101_C17_F25_S5_20261027231301606.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S4 | C17 | t_ralghussein | 20-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2177167/BAIT_BAC101_C17_F25_S4_20261020231349364.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S3 | C17 | t_ralghussein | 13-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2173295/BAIT_BAC101_C17_F25_S3_20261013233552672.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S2 | C17 | t_ralghussein | 06-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2169851/BAIT_BAC101_C17_F25_S2_20261006231004272.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S11 | C18 | t_ralghussein | 10-12-2026 20:00",
+      "url": "http://sessions.svuonline.org/files/2201412/BAIT_BAC101_C18_F25_S11_20261210220559736.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S10 | C18 | t_ralghussein | 03-12-2026 20:00",
+      "url": "http://sessions.svuonline.org/files/2201411/BAIT_BAC101_C18_F25_S10_2026120322063673.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S9 | C18 | t_ralghussein | 26-11-2026 20:00",
+      "url": "http://sessions.svuonline.org/files/2197515/BAIT_BAC101_C18_F25_S9_20261126220052492.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S8 | C18 | t_ralghussein | 19-11-2026 20:00",
+      "url": "http://sessions.svuonline.org/files/2194406/BAIT_BAC101_C18_F25_S8_20261119215808355.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S7 | C18 | t_ralghussein | 12-11-2026 20:00",
+      "url": "http://sessions.svuonline.org/files/2190258/BAIT_BAC101_C18_F25_S7_20261112215857657.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S6 | C18 | t_ralghussein | 05-11-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2186408/BAIT_BAC101_C18_F25_S6_20261105221607707.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S5 | C18 | t_ralghussein | 29-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2182377/BAIT_BAC101_C18_F25_S5_20261029230210453.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S4 | C18 | t_ralghussein | 22-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2177168/BAIT_BAC101_C18_F25_S4_20261022231230252.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S3 | C18 | t_ralghussein | 15-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2173296/BAIT_BAC101_C18_F25_S3_2026101523071067.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S2 | C18 | t_ralghussein | 08-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2169855/BAIT_BAC101_C18_F25_S2_20261008230928434.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S12 | C3 | t_ralghussein | 08-12-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2201407/BAIT_BAC101_C3_F25_S12_20261208175739849.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S11 | C3 | t_ralghussein | 01-12-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2201405/BAIT_BAC101_C3_F25_S11_20261201182319615.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S10 | C3 | t_ralghussein | 24-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2197513/BAIT_BAC101_C3_F25_S10_20261124183842425.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S9 | C3 | t_ralghussein | 17-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2194404/BAIT_BAC101_C3_F25_S9_20261117182415537.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S8 | C3 | t_ralghussein | 11-11-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2193347/BAIT_BAC101_C3_F25_S8_20261111201034406.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S7 | C3 | t_ralghussein | 10-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2190256/BAIT_BAC101_C3_F25_S7_20261110220840658.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S5 | C3 | t_ralghussein | 27-10-2026 15:00",
+      "url": "http://sessions.svuonline.org/files/2182378/BAIT_BAC101_C3_F25_S5_20261027191249147.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S4 | C3 | t_ralghussein | 20-10-2026 15:00",
+      "url": "http://sessions.svuonline.org/files/2177166/BAIT_BAC101_C3_F25_S4_20261020191840509.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S3 | C3 | t_ralghussein | 13-10-2026 15:00",
+      "url": "http://sessions.svuonline.org/files/2173294/BAIT_BAC101_C3_F25_S3_20261013192706149.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S2 | C3 | t_ralghussein | 06-10-2026 15:00",
+      "url": "http://sessions.svuonline.org/files/2169849/BAIT_BAC101_C3_F25_S2_20261006191610442.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S13 | C7 | t_sjari | 07-11-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2191641/BAIT_BAC101_C7_F25_S13_20261107172324279.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S12 | C7 | t_sjari | 07-11-2026 08:00",
+      "url": "http://sessions.svuonline.org/files/2191137/BAIT_BAC101_C7_F25_S12_20261107115750536.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S11 | C7 | t_sjari | 31-10-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2187317/BAIT_BAC101_C7_F25_S11_20261031180858152.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S10 | C7 | t_sjari | 31-10-2026 08:00",
+      "url": "http://sessions.svuonline.org/files/2186857/BAIT_BAC101_C7_F25_S10_20261031101917978.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S9 | C7 | t_sjari | 24-10-2026 11:00",
+      "url": "http://sessions.svuonline.org/files/2183062/BAIT_BAC101_C7_F25_S9_20261024203230348.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S8 | C7 | t_sjari | 24-10-2026 07:00",
+      "url": "http://sessions.svuonline.org/files/2182366/BAIT_BAC101_C7_F25_S8_20261024112443119.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S7 | C7 | t_sjari | 17-10-2026 15:00",
+      "url": "http://sessions.svuonline.org/files/2178538/BAIT_BAC101_C7_F25_S7_20261017195233295.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S6 | C7 | t_sjari | 17-10-2026 07:00",
+      "url": "http://sessions.svuonline.org/files/2178033/BAIT_BAC101_C7_F25_S6_20261017110304519.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S5 | C7 | t_sjari | 11-10-2026 11:00",
+      "url": "http://sessions.svuonline.org/files/2174667/BAIT_BAC101_C7_F25_S5_20261017195123763.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S4 | C7 | t_sjari | 10-10-2026 07:00",
+      "url": "http://sessions.svuonline.org/files/2173511/BAIT_BAC101_C7_F25_S4_20261010111414862.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S2 | C7 | t_sjari | 03-10-2026 07:00",
+      "url": "http://sessions.svuonline.org/files/2169160/BAIT_BAC101_C7_F25_S2_20261003113201704.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S1 | C7 | t_sjari | 26-09-2026 07:00",
+      "url": "http://sessions.svuonline.org/files/2165504/BAIT_BAC101_C7_F25_S1_20260926111255733.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S13 | C8 | t_sjari | 07-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2191615/BAIT_BAC101_C8_F25_S13_20261107171924466.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S12 | C8 | t_sjari | 07-11-2026 10:00",
+      "url": "http://sessions.svuonline.org/files/2191138/BAIT_BAC101_C8_F25_S12_2026110711571483.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S11 | C8 | t_sjari | 31-10-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2187494/BAIT_BAC101_C8_F25_S11_20261031181040606.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S10 | C8 | t_sjari | 31-10-2026 10:00",
+      "url": "http://sessions.svuonline.org/files/2186858/BAIT_BAC101_C8_F25_S10_2026103112012153.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S9 | C8 | t_sjari | 24-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2182814/BAIT_BAC101_C8_F25_S9_20261024203304973.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S8 | C8 | t_sjari | 24-10-2026 09:00",
+      "url": "http://sessions.svuonline.org/files/2182367/BAIT_BAC101_C8_F25_S8_2026102413262172.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S7 | C8 | t_sjari | 17-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2178774/BAIT_BAC101_C8_F25_S7_20261017195346482.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S6 | C8 | t_sjari | 17-10-2026 09:00",
+      "url": "http://sessions.svuonline.org/files/2178112/BAIT_BAC101_C8_F25_S6_20261017130054847.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S5 | C8 | t_sjari | 11-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2174086/BAIT_BAC101_C8_F25_S5_20261011175903253.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S4 | C8 | t_sjari | 10-10-2026 09:00",
+      "url": "http://sessions.svuonline.org/files/2173512/BAIT_BAC101_C8_F25_S4_20261010125606159.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S3 | C8 | t_sjari | 04-10-2026 11:00",
+      "url": "http://sessions.svuonline.org/files/2170641/BAIT_BAC101_C8_F25_S3_20261004191601151.lrec"
+    },
+    {
+      "course": "BAC101 (جميع الأساتذة)",
+      "title": "S2 | C8 | t_sjari | 03-10-2026 09:00",
+      "url": "http://sessions.svuonline.org/files/2169161/BAIT_BAC101_C8_F25_S2_20261003130827908.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S14 | C5 | t_aalkhoury | 29-11-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2202263/BAIT_IIS202_C5_F25_S14_2026120123501690.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S13 | C5 | t_aalkhoury | 21-11-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2198721/BAIT_IIS202_C5_F25_S13_2026112822400286.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S12 | C5 | t_aalkhoury | 12-11-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2194294/BAIT_IIS202_C5_F25_S12_20261114204316407.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S11 | C5 | t_aalkhoury | 05-11-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2190524/BAIT_IIS202_C5_F25_S11_20261107213328216.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S10 | C5 | t_aalkhoury | 03-11-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2189297/BAIT_IIS202_C5_F25_S10_20261103220338526.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S9 | C5 | t_aalkhoury | 29-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2185707/BAIT_IIS202_C5_F25_S9_20261103215659948.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S8 | C5 | t_aalkhoury | 26-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2184153/BAIT_IIS202_C5_F25_S8_20261028202457801.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S7 | C5 | t_aalkhoury | 22-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2181774/BAIT_IIS202_C5_F25_S7_20261022221809221.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S6 | C5 | t_aalkhoury | 20-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2180510/BAIT_IIS202_C5_F25_S6_20261022100256701.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S5 | C5 | t_aalkhoury | 15-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2176932/BAIT_IIS202_C5_F25_S5_20261015221350426.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S4 | C5 | t_aalkhoury | 13-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2175902/BAIT_IIS202_C5_F25_S4_20261014235123704.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S3 | C5 | t_aalkhoury | 08-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2172617/BAIT_IIS202_C5_F25_S3_20261009224506880.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S2 | C5 | t_aalkhoury | 06-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2171747/BAIT_IIS202_C5_F25_S2_20261009224311693.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S1 | C5 | t_aalkhoury | 01-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2168316/BAIT_IIS202_C5_F25_S1_20261002000531875.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S14 | C7 | t_aalkhoury | 29-11-2026 20:00",
+      "url": "http://sessions.svuonline.org/files/2202264/BAIT_IIS202_C7_F25_S14_20261201235030653.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S13 | C7 | t_aalkhoury | 21-11-2026 20:00",
+      "url": "http://sessions.svuonline.org/files/2198722/BAIT_IIS202_C7_F25_S13_20261128224042836.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S12 | C7 | t_aalkhoury | 12-11-2026 20:00",
+      "url": "http://sessions.svuonline.org/files/2194374/BAIT_IIS202_C7_F25_S12_20261114204317297.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S11 | C7 | t_aalkhoury | 05-11-2026 20:00",
+      "url": "http://sessions.svuonline.org/files/2190525/BAIT_IIS202_C7_F25_S11_20261107213428982.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S10 | C7 | t_aalkhoury | 03-11-2026 20:00",
+      "url": "http://sessions.svuonline.org/files/2189306/BAIT_IIS202_C7_F25_S10_20261103221241870.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S9 | C7 | t_aalkhoury | 29-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2185708/BAIT_IIS202_C7_F25_S9_20261103215656760.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S8 | C7 | t_aalkhoury | 26-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2184154/BAIT_IIS202_C7_F25_S8_20261028202426520.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S7 | C7 | t_aalkhoury | 22-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2181775/BAIT_IIS202_C7_F25_S7_20261022230927565.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S6 | C7 | t_aalkhoury | 20-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2180511/BAIT_IIS202_C7_F25_S6_20261022100331232.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S5 | C7 | t_aalkhoury | 15-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2176935/BAIT_IIS202_C7_F25_S5_20261015230515551.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S4 | C7 | t_aalkhoury | 13-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2175903/BAIT_IIS202_C7_F25_S4_20261014235140189.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S3 | C7 | t_aalkhoury | 08-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2172618/BAIT_IIS202_C7_F25_S3_20261009224513474.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S2 | C7 | t_aalkhoury | 06-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2171748/BAIT_IIS202_C7_F25_S2_20261009224443224.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S12 | C11 | t_hdroubi | 05-12-2026 12:00",
+      "url": "http://sessions.svuonline.org/files/2206089/BAIT_IIS202_C11_F25_S12_20261205134857778.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S11 | C11 | t_hdroubi | 03-12-2026 14:00",
+      "url": "http://sessions.svuonline.org/files/2204804/BAIT_IIS202_C11_F25_S11_20261203160832696.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S10 | C11 | t_hdroubi | 30-11-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2202942/BAIT_IIS202_C11_F25_S10_20261130195950717.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S9 | C11 | t_hdroubi | 28-11-2026 14:00",
+      "url": "http://sessions.svuonline.org/files/2201715/BAIT_IIS202_C11_F25_S9_20261128155441806.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S8 | C11 | t_hdroubi | 18-11-2026 14:00",
+      "url": "http://sessions.svuonline.org/files/2196919/BAIT_IIS202_C11_F25_S8_20261118160333374.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S7 | C11 | t_hdroubi | 14-11-2026 10:00",
+      "url": "http://sessions.svuonline.org/files/2195057/BAIT_IIS202_C11_F25_S7_2026111411471333.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S6 | C11 | t_hdroubi | 07-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2191580/BAIT_IIS202_C11_F25_S6_20261107223119232.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S5 | C11 | t_hdroubi | 31-10-2026 14:00",
+      "url": "http://sessions.svuonline.org/files/2187168/BAIT_IIS202_C11_F25_S5_20261031163315771.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S4 | C11 | t_hdroubi | 24-10-2026 13:00",
+      "url": "http://sessions.svuonline.org/files/2182811/BAIT_IIS202_C11_F25_S4_20261024165909159.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S3 | C11 | t_hdroubi | 17-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2178398/BAIT_IIS202_C11_F25_S3_20261017205211551.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S2 | C11 | t_hdroubi | 10-10-2026 13:00",
+      "url": "http://sessions.svuonline.org/files/2173770/BAIT_IIS202_C11_F25_S2_20261010170635244.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S1 | C11 | t_hdroubi | 07-10-2026 15:00",
+      "url": "http://sessions.svuonline.org/files/2172194/BAIT_IIS202_C11_F25_S1_20261007185557228.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S12 | C12 | t_hdroubi | 05-12-2026 14:00",
+      "url": "http://sessions.svuonline.org/files/2206090/BAIT_IIS202_C12_F25_S12_20261205155321341.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S11 | C12 | t_hdroubi | 03-12-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2204806/BAIT_IIS202_C12_F25_S11_20261203195636245.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S10 | C12 | t_hdroubi | 30-11-2026 20:00",
+      "url": "http://sessions.svuonline.org/files/2202940/BAIT_IIS202_C12_F25_S10_20261130215720592.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S9 | C12 | t_hdroubi | 28-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2201716/BAIT_IIS202_C12_F25_S9_20261128175724508.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S8 | C12 | t_hdroubi | 18-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2196920/BAIT_IIS202_C12_F25_S8_20261118175827902.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S7 | C12 | t_hdroubi | 14-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2195061/BAIT_IIS202_C12_F25_S7_20261114174848125.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S6 | C12 | t_hdroubi | 07-11-2026 20:00",
+      "url": "http://sessions.svuonline.org/files/2191583/BAIT_IIS202_C12_F25_S6_20261107225045779.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S5 | C12 | t_hdroubi | 31-10-2026 20:00",
+      "url": "http://sessions.svuonline.org/files/2187171/BAIT_IIS202_C12_F25_S5_2026103121501643.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S4 | C12 | t_hdroubi | 24-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2182690/BAIT_IIS202_C12_F25_S4_20261024224659832.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S3 | C12 | t_hdroubi | 20-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2180405/BAIT_IIS202_C12_F25_S3_20261020205521192.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S2 | C12 | t_hdroubi | 17-10-2026 15:00",
+      "url": "http://sessions.svuonline.org/files/2178397/BAIT_IIS202_C12_F25_S2_20261017185302888.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S12 | C9 | t_hdroubi | 05-12-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2206091/BAIT_IIS202_C9_F25_S12_20261205175228888.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S11 | C9 | t_hdroubi | 03-12-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2204805/BAIT_IIS202_C9_F25_S11_20261203175849276.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S10 | C9 | t_hdroubi | 30-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2202938/BAIT_IIS202_C9_F25_S10_2026113018075529.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S9 | C9 | t_hdroubi | 28-11-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2201717/BAIT_IIS202_C9_F25_S9_20261128195957289.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S8 | C9 | t_hdroubi | 18-11-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2196921/BAIT_IIS202_C9_F25_S8_2026111819542058.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S7 | C9 | t_hdroubi | 14-11-2026 12:00",
+      "url": "http://sessions.svuonline.org/files/2195059/BAIT_IIS202_C9_F25_S7_20261114135309783.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S6 | C9 | t_hdroubi | 07-11-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2191582/BAIT_IIS202_C9_F25_S6_20261107223615935.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S5 | C9 | t_hdroubi | 31-10-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2187170/BAIT_IIS202_C9_F25_S5_20261031195340309.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S4 | C9 | t_hdroubi | 24-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2182688/BAIT_IIS202_C9_F25_S4_20261024211223566.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S3 | C9 | t_hdroubi | 20-10-2026 15:00",
+      "url": "http://sessions.svuonline.org/files/2180404/BAIT_IIS202_C9_F25_S3_20261020191022603.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S2 | C9 | t_hdroubi | 17-10-2026 13:00",
+      "url": "http://sessions.svuonline.org/files/2178394/BAIT_IIS202_C9_F25_S2_20261017170145138.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S3 | C10 | t_ketouni | 05-11-2026 06:00",
+      "url": "http://sessions.svuonline.org/files/2190238/BAIT_IIS202_C10_F25_S3_20261202142137784.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S2 | C10 | t_ketouni | 29-10-2026 05:00",
+      "url": "http://sessions.svuonline.org/files/2185855/BAIT_IIS202_C10_F25_S2_20261104182003436.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S1 | C10 | t_ketouni | 08-10-2026 05:00",
+      "url": "http://sessions.svuonline.org/files/2172715/BAIT_IIS202_C10_F25_S1_20261008092852189.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S6 | C3 | t_ketouni | 10-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2193107/BAIT_IIS202_C3_F25_S6_20261202141940252.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S5 | C3 | t_ketouni | 04-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2189923/BAIT_IIS202_C3_F25_S5_20261104181850717.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S3 | C3 | t_ketouni | 20-10-2026 15:00",
+      "url": "http://sessions.svuonline.org/files/2180477/BAIT_IIS202_C3_F25_S3_20261020191748946.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S2 | C3 | t_ketouni | 13-10-2026 15:00",
+      "url": "http://sessions.svuonline.org/files/2175934/BAIT_IIS202_C3_F25_S2_20261020195627665.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S1 | C3 | t_ketouni | 03-10-2026 11:00",
+      "url": "http://sessions.svuonline.org/files/2169705/BAIT_IIS202_C3_F25_S1_20261008092758345.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S8 | C6 | t_ketouni | 22-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2199121/BAIT_IIS202_C6_F25_S8_20261202143006549.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S7 | C6 | t_ketouni | 21-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2198684/BAIT_IIS202_C6_F25_S7_2026112917022935.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S6 | C6 | t_ketouni | 08-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2192127/BAIT_IIS202_C6_F25_S6_2026110818155261.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S5 | C6 | t_ketouni | 01-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2188022/BAIT_IIS202_C6_F25_S5_20261101183211764.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S4 | C6 | t_ketouni | 25-10-2026 15:00",
+      "url": "http://sessions.svuonline.org/files/2183490/BAIT_IIS202_C6_F25_S4_20261025191643416.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S2 | C6 | t_ketouni | 14-10-2026 15:00",
+      "url": "http://sessions.svuonline.org/files/2176650/BAIT_IIS202_C6_F25_S2_20261020195907634.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S1 | C6 | t_ketouni | 11-10-2026 15:00",
+      "url": "http://sessions.svuonline.org/files/2174669/BAIT_IIS202_C6_F25_S1_20261012070756554.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S12 | C2 | t_obarakat | 27-11-2026 10:00",
+      "url": "http://sessions.svuonline.org/files/2201033/BAIT_IIS202_C2_F25_S12_20261127122148976.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S11 | C2 | t_obarakat | 20-11-2026 10:00",
+      "url": "http://sessions.svuonline.org/files/2197962/BAIT_IIS202_C2_F25_S11_20261120121908113.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S10 | C2 | t_obarakat | 13-11-2026 10:00",
+      "url": "http://sessions.svuonline.org/files/2194528/BAIT_IIS202_C2_F25_S10_2026111313075306.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S9 | C2 | t_obarakat | 06-11-2026 10:00",
+      "url": "http://sessions.svuonline.org/files/2190815/BAIT_IIS202_C2_F25_S9_20261106125828190.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S8 | C2 | t_obarakat | 30-10-2026 09:00",
+      "url": "http://sessions.svuonline.org/files/2186310/BAIT_IIS202_C2_F25_S8_20261030125718184.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S7 | C2 | t_obarakat | 23-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2182413/BAIT_IIS202_C2_F25_S7_20261023215000327.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S6 | C2 | t_obarakat | 23-10-2026 09:00",
+      "url": "http://sessions.svuonline.org/files/2182097/BAIT_IIS202_C2_F25_S6_20261023134653940.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S4 | C2 | t_obarakat | 16-10-2026 09:00",
+      "url": "http://sessions.svuonline.org/files/2177415/BAIT_IIS202_C2_F25_S4_20261016133904647.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S3 | C2 | t_obarakat | 09-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2173571/BAIT_IIS202_C2_F25_S3_20261009210822911.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S2 | C2 | t_obarakat | 09-10-2026 09:00",
+      "url": "http://sessions.svuonline.org/files/2173265/BAIT_IIS202_C2_F25_S2_20261009170535406.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S1 | C2 | t_obarakat | 02-10-2026 09:00",
+      "url": "http://sessions.svuonline.org/files/2168731/BAIT_IIS202_C2_F25_S1_20261002140552875.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S12 | C1 | t_waboud | 19-11-2026 06:00",
+      "url": "http://sessions.svuonline.org/files/2196876/BAIT_IIS202_C1_F25_S12_20261122124911171.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S11 | C1 | t_waboud | 17-11-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2196420/BAIT_IIS202_C1_F25_S11_2026111802434913.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S10 | C1 | t_waboud | 10-11-2026 20:00",
+      "url": "http://sessions.svuonline.org/files/2192812/BAIT_IIS202_C1_F25_S10_20261111035459148.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S9 | C1 | t_waboud | 10-11-2026 14:00",
+      "url": "http://sessions.svuonline.org/files/2192808/BAIT_IIS202_C1_F25_S9_20261111035035289.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S8 | C1 | t_waboud | 03-11-2026 10:00",
+      "url": "http://sessions.svuonline.org/files/2188906/BAIT_IIS202_C1_F25_S8_20261103231102456.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S7 | C1 | t_waboud | 27-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2184375/BAIT_IIS202_C1_F25_S7_20261028011620481.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S6 | C1 | t_waboud | 27-10-2026 13:00",
+      "url": "http://sessions.svuonline.org/files/2184367/BAIT_IIS202_C1_F25_S6_20261027172957288.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S5 | C1 | t_waboud | 20-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2180357/BAIT_IIS202_C1_F25_S5_20261020234421708.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S4 | C1 | t_waboud | 14-10-2026 19:00",
+      "url": "http://sessions.svuonline.org/files/2176238/BAIT_IIS202_C1_F25_S4_2026101423280801.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S3 | C1 | t_waboud | 14-10-2026 11:00",
+      "url": "http://sessions.svuonline.org/files/2176234/BAIT_IIS202_C1_F25_S3_20261014152956768.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S2 | C1 | t_waboud | 06-10-2026 13:00",
+      "url": "http://sessions.svuonline.org/files/2171374/BAIT_IIS202_C1_F25_S2_20261006230337131.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S12 | C4 | t_waboud | 17-11-2026 14:00",
+      "url": "http://sessions.svuonline.org/files/2196424/BAIT_IIS202_C4_F25_S12_20261118024237747.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S11 | C4 | t_waboud | 17-11-2026 10:00",
+      "url": "http://sessions.svuonline.org/files/2196422/BAIT_IIS202_C4_F25_S11_20261118024406263.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S10 | C4 | t_waboud | 10-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2192811/BAIT_IIS202_C4_F25_S10_20261111035349945.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S9 | C4 | t_waboud | 10-11-2026 08:00",
+      "url": "http://sessions.svuonline.org/files/2192806/BAIT_IIS202_C4_F25_S9_20261111034935273.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S8 | C4 | t_waboud | 03-11-2026 12:00",
+      "url": "http://sessions.svuonline.org/files/2188907/BAIT_IIS202_C4_F25_S8_20261103230925941.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S7 | C4 | t_waboud | 27-10-2026 15:00",
+      "url": "http://sessions.svuonline.org/files/2184374/BAIT_IIS202_C4_F25_S7_20261028011617934.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S6 | C4 | t_waboud | 27-10-2026 07:00",
+      "url": "http://sessions.svuonline.org/files/2184366/BAIT_IIS202_C4_F25_S6_20261027110427577.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S5 | C4 | t_waboud | 20-10-2026 07:00",
+      "url": "http://sessions.svuonline.org/files/2180110/BAIT_IIS202_C4_F25_S5_20261020234659583.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S4 | C4 | t_waboud | 14-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2176237/BAIT_IIS202_C4_F25_S4_2026101421034795.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S3 | C4 | t_waboud | 13-10-2026 07:00",
+      "url": "http://sessions.svuonline.org/files/2175582/BAIT_IIS202_C4_F25_S3_20261014013225844.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S2 | C4 | t_waboud | 06-10-2026 07:00",
+      "url": "http://sessions.svuonline.org/files/2171373/BAIT_IIS202_C4_F25_S2_20261006231400991.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S12 | C8 | t_waboud | 17-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2196425/BAIT_IIS202_C8_F25_S12_20261122124925937.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S11 | C8 | t_waboud | 17-11-2026 12:00",
+      "url": "http://sessions.svuonline.org/files/2196423/BAIT_IIS202_C8_F25_S11_20261118024845997.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S10 | C8 | t_waboud | 10-11-2026 12:00",
+      "url": "http://sessions.svuonline.org/files/2192810/BAIT_IIS202_C8_F25_S10_20261111034917476.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S9 | C8 | t_waboud | 10-11-2026 06:00",
+      "url": "http://sessions.svuonline.org/files/2192805/BAIT_IIS202_C8_F25_S9_20261111034845398.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S8 | C8 | t_waboud | 03-11-2026 16:00",
+      "url": "http://sessions.svuonline.org/files/2188908/BAIT_IIS202_C8_F25_S8_20261103230812378.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S7 | C8 | t_waboud | 27-10-2026 11:00",
+      "url": "http://sessions.svuonline.org/files/2184373/BAIT_IIS202_C8_F25_S7_20261027233457106.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S6 | C8 | t_waboud | 27-10-2026 05:00",
+      "url": "http://sessions.svuonline.org/files/2184365/BAIT_IIS202_C8_F25_S6_20261027110129624.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S5 | C8 | t_waboud | 20-10-2026 05:00",
+      "url": "http://sessions.svuonline.org/files/2180109/BAIT_IIS202_C8_F25_S5_20261020234654145.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S4 | C8 | t_waboud | 14-10-2026 15:00",
+      "url": "http://sessions.svuonline.org/files/2176236/BAIT_IIS202_C8_F25_S4_20261014210317986.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S3 | C8 | t_waboud | 13-10-2026 05:00",
+      "url": "http://sessions.svuonline.org/files/2175581/BAIT_IIS202_C8_F25_S3_20261013084118316.lrec"
+    },
+    {
+      "course": "IIS202 (جميع الأساتذة)",
+      "title": "S2 | C8 | t_waboud | 06-10-2026 05:00",
+      "url": "http://sessions.svuonline.org/files/2171372/BAIT_IIS202_C8_F25_S2_20261006231900866.lrec"
+    },
+    {
+      "course": "مادة محددة بصف وأستاذ",
+      "title": "S2 | C2 | t_nalwadi | 29-09-2026 15:00",
+      "url": "http://sessions.svuonline.org/files/2167423/BAIT_BAC101_C2_F25_S2_20260930191836986.lrec"
     }
   ]
 }
