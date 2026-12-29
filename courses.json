@@ -1,12 +1,13 @@
 [
   {
-    "name": "BAC101 (جميع الأساتذة)",
+    "name": "INT204 (جميع الأساتذة)",
     "term": "F25",
     "program": "BAIT",
-    "course": "BAC101",
+    "course": "INT204",
     "tutor": "ALL",
     "class": "ALL"
-  },
+  }
+  ,
   {
     "name": "IIS202 (جميع الأساتذة)",
     "term": "F25",
@@ -14,7 +15,8 @@
     "course": "IIS202",
     "tutor": "ALL",
     "class": "ALL"
-  },
+  }
+  ,
   {
     "name": "مادة محددة بصف وأستاذ",
     "term": "F25",
