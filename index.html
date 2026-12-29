@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>محاضراتي السريعة - SVU</title>
+  <style>
+    body { font-family: Tahoma, Arial, sans-serif; background: #f1f5f9; margin: 0; padding: 20px; color: #0f172a; }
+    .wrap { max-width: 850px; margin: auto; }
+    h1 { text-align: center; margin-bottom: 6px; }
+    #updated { text-align: center; color: #64748b; font-size: 13px; margin-bottom: 20px; }
+    .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+    .tab { background: #e2e8f0; border: none; padding: 8px 14px; border-radius: 8px; cursor: pointer; font-size: 14px; }
+    .tab.active { background: #2563eb; color: #fff; }
+    .toolbar { display: flex; gap: 10px; margin-bottom: 16px; flex-wrap: wrap; }
+    input { flex: 1; padding: 10px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 14px; }
+    .copy-btn { background: #0f766e; color: #fff; border: none; padding: 10px 16px; border-radius: 8px; cursor: pointer; font-size: 14px; }
+    .card { background: #fff; padding: 14px 16px; border-radius: 10px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; gap: 12px; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+    .course-tag { font-size: 12px; color: #475569; margin-top: 4px; }
+    .dl-btn { background: #2563eb; color: #fff; text-decoration: none; padding: 8px 14px; border-radius: 6px; font-size: 13px; white-space: nowrap; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>روابط محاضراتي</h1>
+    <div id="updated">جاري التحميل...</div>
+
+    <div class="tabs" id="tabs"></div>
+
+    <div class="toolbar">
+      <input type="text" id="search" placeholder="ابحث برقم الجلسة أو اسم المادة...">
+      <button class="copy-btn" id="copyAll">نسخ جميع الروابط الظاهرة (لـ IDM)</button>
+    </div>
+
+    <div id="list"></div>
+  </div>
+
+  <script>
+    let allLectures = [];
+    let activeCourse = 'الكل';
+    let currentFiltered = [];
+
+    async function init() {
+      try {
+        const res = await fetch('./lectures.json?t=' + Date.now());
+        if (!res.ok) throw new Error('لم يتم العثور على ملف lectures.json بعد.');
+        const data = await res.json();
+        allLectures = data.lectures || [];
+        document.getElementById('updated').textContent = 'آخر تحديث: ' + (data.updated_at || 'غير معروف');
+        renderTabs();
+        applyFilter();
+      } catch (err) {
+        document.getElementById('updated').textContent = err.message;
+      }
+    }
+
+    function renderTabs() {
+      const tabsEl = document.getElementById('tabs');
+      tabsEl.innerHTML = '';
+      const courses = ['الكل', ...new Set(allLectures.map(x => x.course))];
+      courses.forEach(c => {
+        const btn = document.createElement('button');
+        btn.className = 'tab' + (c === activeCourse ? ' active' : '');
+        btn.textContent = c;
+        btn.onclick = () => {
+          activeCourse = c;
+          renderTabs();
+          applyFilter();
+        };
+        tabsEl.appendChild(btn);
+      });
+    }
+
+    function applyFilter() {
+      const q = document.getElementById('search').value.trim().toLowerCase();
+      currentFiltered = allLectures.filter(item => {
+        const matchCourse = activeCourse === 'الكل' || item.course === activeCourse;
+        const matchText = item.title.toLowerCase().includes(q) || item.course.toLowerCase().includes(q);
+        return matchCourse && matchText;
+      });
+      renderList();
+    }
+
+    function renderList() {
+      const listEl = document.getElementById('list');
+      listEl.innerHTML = '';
+      if (!currentFiltered.length) {
+        listEl.innerHTML = '<p style="text-align:center;color:#64748b;">لا توجد محاضرات مطابقة.</p>';
+        return;
+      }
+      currentFiltered.forEach(item => {
+        const card = document.createElement('div');
+        card.className = 'card';
+
+        const info = document.createElement('div');
+        const title = document.createElement('strong');
+        title.textContent = item.title;
+        const tag = document.createElement('div');
+        tag.className = 'course-tag';
+        tag.textContent = item.course;
+        info.append(title, tag);
+
+        const link = document.createElement('a');
+        link.className = 'dl-btn';
+        link.href = item.url;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.textContent = 'تحميل مباشر';
+
+        card.append(info, link);
+        listEl.appendChild(card);
+      });
+    }
+
+    document.getElementById('search').addEventListener('input', applyFilter);
+    document.getElementById('copyAll').addEventListener('click', async () => {
+      if (!currentFiltered.length) return;
+      const text = currentFiltered.map(x => x.url).join('\n');
+      await navigator.clipboard.writeText(text);
+      const btn = document.getElementById('copyAll');
+      btn.textContent = `تم نسخ ${currentFiltered.length} رابط!`;
+      setTimeout(() => btn.textContent = 'نسخ جميع الروابط الظاهرة (لـ IDM)', 2000);
+    });
+
+    init();
+  </script>
+</body>
+</html>
