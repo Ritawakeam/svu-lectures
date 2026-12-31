@@ -6,5 +6,140 @@
     "course": "IPI405",
     "tutor": "ALL",
     "class": "ALL"
-  } 
+  }
+  ,
+   {
+    "name": "IIS404 إدارة قواعد بيانات MS-SQL Server",
+    "term": "F25",
+    "program": "BAIT",
+    "course": "IIS404",
+    "tutor": "ALL",
+    "class": "ALL"
+  }
+  ,
+   {
+    "name": "INT203 الشبكات اللاسلكية",
+    "term": "F25",
+    "program": "BAIT",
+    "course": "INT203",
+    "tutor": "ALL",
+    "class": "ALL"
+  }
+  ,
+   {
+    "name": "IIS406 إدارة قواعد بيانات Oracle 2",
+    "term": "F25",
+    "program": "BAIT",
+    "course": "IIS406",
+    "tutor": "ALL",
+    "class": "ALL"
+  }
+  ,
+   {
+    "name": "IIS405 إدارة قواعد بيانات Oracle 1",
+    "term": "F25",
+    "program": "BAIT",
+    "course": "IIS405",
+    "tutor": "ALL",
+    "class": "ALL"
+  }
+  ,
+   {
+    "name": "INT204 مبادئ التوجيه",
+    "term": "F25",
+    "program": "BAIT",
+    "course": "INT204",
+    "tutor": "ALL",
+    "class": "ALL"
+  }
+  ,
+   {
+    "name": "ISE301 هندسة البرمجيات",
+    "term": "F25",
+    "program": "BAIT",
+    "course": "ISE301",
+    "tutor": "ALL",
+    "class": "ALL"
+  }
+  ,
+   {
+    "name": "IWB303 برمجة التطبيقات النقّالة",
+    "term": "F25",
+    "program": "BAIT",
+    "course": "IWB303",
+    "tutor": "ALL",
+    "class": "ALL"
+  }
+  ,
+    {
+    "name": "IWB404 أمن التطبيقات والمعطيات",
+    "term": "F25",
+    "program": "BAIT",
+    "course": "IWB404",
+    "tutor": "ALL",
+    "class": "ALL"
+  }
+  ,
+    {
+    "name": "GMA205 الاحتمالات والاحصاء",
+    "term": "F25",
+    "program": "BAIT",
+    "course": "GMA205",
+    "tutor": "ALL",
+    "class": "ALL"
+  }
+  ,
+    {
+    "name": "GDE101 الإلكترونيات رقمية",
+    "term": "F25",
+    "program": "BAIT",
+    "course": "GDE101",
+    "tutor": "ALL",
+    "class": "ALL"
+  }
+  ,
+    {
+    "name": "ISE302 إدارة مشاريع تقانة المعلومات",
+    "term": "F25",
+    "program": "BAIT",
+    "course": "ISE302",
+    "tutor": "ALL",
+    "class": "ALL"
+  }
+  ,
+    {
+    "name": "INT305 أمن الشبكات والبنية التحتية المعلوماتية",
+    "term": "F25",
+    "program": "BAIT",
+    "course": "INT305",
+    "tutor": "ALL",
+    "class": "ALL"
+  }
+  ,
+    {
+    "name": "BAC101 أسس المحاسبة",
+    "term": "F25",
+    "program": "BAIT",
+    "course": "BAC101",
+    "tutor": "ALL",
+    "class": "ALL"
+  }
+  ,
+    {
+    "name": "BMN202 مدخل إلى التسويق",
+    "term": "F25",
+    "program": "BAIT",
+    "course": "BMN202",
+    "tutor": "ALL",
+    "class": "ALL"
+  }
+  ,
+    {
+    "name": "BFB305 الخدمات المصرفيّة",
+    "term": "F25",
+    "program": "BAIT",
+    "course": "BFB305",
+    "tutor": "ALL",
+    "class": "ALL"
+  }
 ]
