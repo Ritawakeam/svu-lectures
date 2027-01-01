@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 19:54 UTC",
+  "updated_at": "2027-01-01 05:56 UTC",
   "lectures": [
     {
       "course": "IPI405 مشروع",
@@ -59,7 +59,7 @@
     {
       "course": "IIS404 إدارة قواعد بيانات MS-SQL Server",
       "title": "S10 | C1 | t_aymohammad | 07-11-2026 10:00",
-      "url": "http://sessions.svuonline.org/files/2191486/BAIT_IIS404_C1_F25_S10_20261111203209656.lrec"
+      "url": "http://sessions.svuonline.org/files/2191486/BAIT_IIS404_C1_F25_S10_20261111203102734.lrec"
     },
     {
       "course": "IIS404 إدارة قواعد بيانات MS-SQL Server",
@@ -164,7 +164,12 @@
     {
       "course": "IIS404 إدارة قواعد بيانات MS-SQL Server",
       "title": "S3 | C2 | t_aymohammad | 09-10-2026 19:00",
-      "url": "http://sessions.svuonline.org/files/2173723/BAIT_IIS404_C2_F25_S3_20261009222551146.lrec"
+      "url": "http://sessions.svuonline.org/files/2173723/BAIT_IIS404_C2_F25_S3_20261009222407365.lrec"
+    },
+    {
+      "course": "IIS404 إدارة قواعد بيانات MS-SQL Server",
+      "title": "S2 | C2 | t_aymohammad | 06-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2171570/BAIT_IIS404_C2_F25_S2_20261007194815635.lrec"
     },
     {
       "course": "IIS404 إدارة قواعد بيانات MS-SQL Server",
@@ -189,7 +194,7 @@
     {
       "course": "IIS404 إدارة قواعد بيانات MS-SQL Server",
       "title": "S10 | C3 | t_aymohammad | 11-11-2026 18:00",
-      "url": "http://sessions.svuonline.org/files/2193603/BAIT_IIS404_C3_F25_S10_20261111203157719.lrec"
+      "url": "http://sessions.svuonline.org/files/2193603/BAIT_IIS404_C3_F25_S10_20261111203049734.lrec"
     },
     {
       "course": "IIS404 إدارة قواعد بيانات MS-SQL Server",
@@ -234,7 +239,7 @@
     {
       "course": "INT203 الشبكات اللاسلكية",
       "title": "S12 | C10 | t_balsahwa | 05-12-2026 10:00",
-      "url": "http://sessions.svuonline.org/files/2206064/BAIT_INT203_C10_F25_S12_20261209181835580.lrec"
+      "url": "http://sessions.svuonline.org/files/2206064/BAIT_INT203_C10_F25_S12_20261209182035283.lrec"
     },
     {
       "course": "INT203 الشبكات اللاسلكية",
@@ -269,7 +274,7 @@
     {
       "course": "INT203 الشبكات اللاسلكية",
       "title": "S5 | C10 | t_balsahwa | 24-10-2026 09:00",
-      "url": "http://sessions.svuonline.org/files/2182622/BAIT_INT203_C10_F25_S5_20261024130852776.lrec"
+      "url": "http://sessions.svuonline.org/files/2182622/BAIT_INT203_C10_F25_S5_20261024132016760.lrec"
     },
     {
       "course": "INT203 الشبكات اللاسلكية",
@@ -334,7 +339,7 @@
     {
       "course": "INT203 الشبكات اللاسلكية",
       "title": "S4 | C8 | t_balsahwa | 21-10-2026 15:00",
-      "url": "http://sessions.svuonline.org/files/2180841/BAIT_INT203_C8_F25_S4_20261021200943445.lrec"
+      "url": "http://sessions.svuonline.org/files/2180841/BAIT_INT203_C8_F25_S4_20261021200915476.lrec"
     },
     {
       "course": "INT203 الشبكات اللاسلكية",
@@ -349,7 +354,7 @@
     {
       "course": "INT203 الشبكات اللاسلكية",
       "title": "S12 | C9 | t_balsahwa | 08-12-2026 18:00",
-      "url": "http://sessions.svuonline.org/files/2207830/BAIT_INT203_C9_F25_S12_20261209182155627.lrec"
+      "url": "http://sessions.svuonline.org/files/2207830/BAIT_INT203_C9_F25_S12_20261209182543533.lrec"
     },
     {
       "course": "INT203 الشبكات اللاسلكية",
@@ -429,12 +434,12 @@
     {
       "course": "INT203 الشبكات اللاسلكية",
       "title": "S10 | C6 | t_oalkhouli | 17-11-2026 20:00",
-      "url": "http://sessions.svuonline.org/files/2196789/BAIT_INT203_C6_F25_S10_20261124201633628.lrec"
+      "url": "http://sessions.svuonline.org/files/2196789/BAIT_INT203_C6_F25_S10_20261124201505456.lrec"
     },
     {
       "course": "INT203 الشبكات اللاسلكية",
       "title": "S9 | C6 | t_oalkhouli | 10-11-2026 20:00",
-      "url": "http://sessions.svuonline.org/files/2193292/BAIT_INT203_C6_F25_S9_20261110205030314.lrec"
+      "url": "http://sessions.svuonline.org/files/2193292/BAIT_INT203_C6_F25_S9_20261110210301564.lrec"
     },
     {
       "course": "INT203 الشبكات اللاسلكية",
@@ -474,7 +479,7 @@
     {
       "course": "INT203 الشبكات اللاسلكية",
       "title": "S1 | C6 | t_oalkhouli | 02-10-2026 15:00",
-      "url": "http://sessions.svuonline.org/files/2169203/BAIT_INT203_C6_F25_S1_20261002220833746.lrec"
+      "url": "http://sessions.svuonline.org/files/2169203/BAIT_INT203_C6_F25_S1_20261002220915215.lrec"
     },
     {
       "course": "INT203 الشبكات اللاسلكية",
@@ -543,11 +548,6 @@
     },
     {
       "course": "INT203 الشبكات اللاسلكية",
-      "title": "S1 | C7 | t_oalkhouli | 30-09-2026 13:00",
-      "url": "http://sessions.svuonline.org/files/2168065/BAIT_INT203_C7_F25_S1_20261002220925918.lrec"
-    },
-    {
-      "course": "INT203 الشبكات اللاسلكية",
       "title": "S9 | C1 | t_wjuneidi | 04-12-2026 10:00",
       "url": "http://sessions.svuonline.org/files/2205396/BAIT_INT203_C1_F25_S9_20261204100442556.lrec"
     },
@@ -589,7 +589,7 @@
     {
       "course": "INT203 الشبكات اللاسلكية",
       "title": "S1 | C1 | t_wjuneidi | 09-10-2026 05:00",
-      "url": "http://sessions.svuonline.org/files/2173200/BAIT_INT203_C1_F25_S1_20261009084742805.lrec"
+      "url": "http://sessions.svuonline.org/files/2173200/BAIT_INT203_C1_F25_S1_20261009084638602.lrec"
     },
     {
       "course": "INT203 الشبكات اللاسلكية",
@@ -639,7 +639,7 @@
     {
       "course": "INT203 الشبكات اللاسلكية",
       "title": "S5 | C3 | t_wjuneidi | 18-11-2026 06:00",
-      "url": "http://sessions.svuonline.org/files/2196890/BAIT_INT203_C3_F25_S5_20261118085007411.lrec"
+      "url": "http://sessions.svuonline.org/files/2196890/BAIT_INT203_C3_F25_S5_20261118085013661.lrec"
     },
     {
       "course": "INT203 الشبكات اللاسلكية",
@@ -709,7 +709,7 @@
     {
       "course": "IIS406 إدارة قواعد بيانات Oracle 2",
       "title": "S1 | C1 | t_jmahmoud | 26-09-2026 17:00",
-      "url": "http://sessions.svuonline.org/files/2166014/BAIT_IIS406_C1_F25_S1_20260927152938307.lrec"
+      "url": "http://sessions.svuonline.org/files/2166014/BAIT_IIS406_C1_F25_S1_20260927153002167.lrec"
     },
     {
       "course": "IIS406 إدارة قواعد بيانات Oracle 2",
@@ -824,7 +824,7 @@
     {
       "course": "IIS405 إدارة قواعد بيانات Oracle 1",
       "title": "S8 | C1 | t_jbattikh | 13-11-2026 12:00",
-      "url": "http://sessions.svuonline.org/files/2194460/BAIT_IIS405_C1_F25_S8_20261113141601365.lrec"
+      "url": "http://sessions.svuonline.org/files/2194460/BAIT_IIS405_C1_F25_S8_20261113141548350.lrec"
     },
     {
       "course": "IIS405 إدارة قواعد بيانات Oracle 1",
@@ -909,7 +909,7 @@
     {
       "course": "IIS405 إدارة قواعد بيانات Oracle 1",
       "title": "S10 | C3 | t_jbattikh | 27-11-2026 16:00",
-      "url": "http://sessions.svuonline.org/files/2201184/BAIT_IIS405_C3_F25_S10_20261127135002851.lrec"
+      "url": "http://sessions.svuonline.org/files/2201184/BAIT_IIS405_C3_F25_S10_20261127174029186.lrec"
     },
     {
       "course": "IIS405 إدارة قواعد بيانات Oracle 1",
@@ -1014,7 +1014,7 @@
     {
       "course": "INT204 مبادئ التوجيه",
       "title": "S2 | C2 | t_ahamda | 14-10-2026 17:00",
-      "url": "http://sessions.svuonline.org/files/2176788/BAIT_INT204_C2_F25_S2_20261014235623673.lrec"
+      "url": "http://sessions.svuonline.org/files/2176788/BAIT_INT204_C2_F25_S2_20261014235554642.lrec"
     },
     {
       "course": "INT204 مبادئ التوجيه",
@@ -1074,7 +1074,7 @@
     {
       "course": "INT204 مبادئ التوجيه",
       "title": "S4 | C3 | t_ahamda | 28-10-2026 19:00",
-      "url": "http://sessions.svuonline.org/files/2185643/BAIT_INT204_C3_F25_S4_20261028222152473.lrec"
+      "url": "http://sessions.svuonline.org/files/2185643/BAIT_INT204_C3_F25_S4_20261028222119270.lrec"
     },
     {
       "course": "INT204 مبادئ التوجيه",
@@ -1224,7 +1224,7 @@
     {
       "course": "ISE301 هندسة البرمجيات",
       "title": "S1 | C10 | t_amoustapha | 26-09-2026 11:00",
-      "url": "http://sessions.svuonline.org/files/2165737/BAIT_ISE301_C10_F25_S1_20260926152558103.lrec"
+      "url": "http://sessions.svuonline.org/files/2165737/BAIT_ISE301_C10_F25_S1_20260926152751822.lrec"
     },
     {
       "course": "ISE301 هندسة البرمجيات",
@@ -1488,11 +1488,6 @@
     },
     {
       "course": "ISE301 هندسة البرمجيات",
-      "title": "S5 | C7 | t_mamohamed | 02-11-2026 18:00",
-      "url": "http://sessions.svuonline.org/files/2188535/BAIT_ISE301_C7_F25_S5_20261104221320561.lrec"
-    },
-    {
-      "course": "ISE301 هندسة البرمجيات",
       "title": "S4 | C7 | t_mamohamed | 26-10-2026 17:00",
       "url": "http://sessions.svuonline.org/files/2183693/BAIT_ISE301_C7_F25_S4_20261029091120320.lrec"
     },
@@ -1674,7 +1669,7 @@
     {
       "course": "IWB303 برمجة التطبيقات النقّالة",
       "title": "S9 | C1 | t_mmustafa | 14-12-2026 06:00",
-      "url": "http://sessions.svuonline.org/files/2210955/BAIT_IWB303_C1_F25_S9_20261215115715347.lrec"
+      "url": "http://sessions.svuonline.org/files/2210955/BAIT_IWB303_C1_F25_S9_20261215115522300.lrec"
     },
     {
       "course": "IWB303 برمجة التطبيقات النقّالة",
@@ -1714,12 +1709,12 @@
     {
       "course": "IWB303 برمجة التطبيقات النقّالة",
       "title": "S1 | C1 | t_mmustafa | 28-09-2026 07:00",
-      "url": "http://sessions.svuonline.org/files/2166740/BAIT_IWB303_C1_F25_S1_20260928114339465.lrec"
+      "url": "http://sessions.svuonline.org/files/2166740/BAIT_IWB303_C1_F25_S1_20260928112929230.lrec"
     },
     {
       "course": "IWB303 برمجة التطبيقات النقّالة",
       "title": "S9 | C2 | t_mmustafa | 14-12-2026 06:00",
-      "url": "http://sessions.svuonline.org/files/2210956/BAIT_IWB303_C2_F25_S9_20261215115644300.lrec"
+      "url": "http://sessions.svuonline.org/files/2210956/BAIT_IWB303_C2_F25_S9_20261215114831816.lrec"
     },
     {
       "course": "IWB303 برمجة التطبيقات النقّالة",
@@ -1739,7 +1734,7 @@
     {
       "course": "IWB303 برمجة التطبيقات النقّالة",
       "title": "S5 | C2 | t_mmustafa | 25-10-2026 17:00",
-      "url": "http://sessions.svuonline.org/files/2182942/BAIT_IWB303_C2_F25_S5_20261025212138279.lrec"
+      "url": "http://sessions.svuonline.org/files/2182942/BAIT_IWB303_C2_F25_S5_20261025204348451.lrec"
     },
     {
       "course": "IWB303 برمجة التطبيقات النقّالة",
@@ -1759,7 +1754,7 @@
     {
       "course": "IWB303 برمجة التطبيقات النقّالة",
       "title": "S9 | C3 | t_mmustafa | 14-12-2026 06:00",
-      "url": "http://sessions.svuonline.org/files/2210958/BAIT_IWB303_C3_F25_S9_20261215115504175.lrec"
+      "url": "http://sessions.svuonline.org/files/2210958/BAIT_IWB303_C3_F25_S9_20261215114957425.lrec"
     },
     {
       "course": "IWB303 برمجة التطبيقات النقّالة",
@@ -1829,7 +1824,7 @@
     {
       "course": "IWB404 أمن التطبيقات والمعطيات",
       "title": "S5 | C1 | t_ahamda | 24-10-2026 17:00",
-      "url": "http://sessions.svuonline.org/files/2183016/BAIT_IWB404_C1_F25_S5_20261024214934504.lrec"
+      "url": "http://sessions.svuonline.org/files/2183016/BAIT_IWB404_C1_F25_S5_20261024214554348.lrec"
     },
     {
       "course": "IWB404 أمن التطبيقات والمعطيات",
@@ -2019,7 +2014,7 @@
     {
       "course": "GMA205 الاحتمالات والاحصاء",
       "title": "S12 | C2 | t_aalghashi | 29-11-2026 16:00",
-      "url": "http://sessions.svuonline.org/files/2199605/BAIT_GMA205_C2_F25_S12_20261130194639170.lrec"
+      "url": "http://sessions.svuonline.org/files/2199605/BAIT_GMA205_C2_F25_S12_20261130194905232.lrec"
     },
     {
       "course": "GMA205 الاحتمالات والاحصاء",
@@ -2079,7 +2074,7 @@
     {
       "course": "GMA205 الاحتمالات والاحصاء",
       "title": "S12 | C3 | t_aalghashi | 29-11-2026 18:00",
-      "url": "http://sessions.svuonline.org/files/2199606/BAIT_GMA205_C3_F25_S12_20261130195018482.lrec"
+      "url": "http://sessions.svuonline.org/files/2199606/BAIT_GMA205_C3_F25_S12_20261130194954560.lrec"
     },
     {
       "course": "GMA205 الاحتمالات والاحصاء",
@@ -2109,7 +2104,7 @@
     {
       "course": "GMA205 الاحتمالات والاحصاء",
       "title": "S6 | C3 | t_aalghashi | 18-10-2026 17:00",
-      "url": "http://sessions.svuonline.org/files/2179082/BAIT_GMA205_C3_F25_S6_20261104200618624.lrec"
+      "url": "http://sessions.svuonline.org/files/2179082/BAIT_GMA205_C3_F25_S6_20261104200440499.lrec"
     },
     {
       "course": "GMA205 الاحتمالات والاحصاء",
@@ -2134,7 +2129,7 @@
     {
       "course": "GMA205 الاحتمالات والاحصاء",
       "title": "S12 | C8 | t_aalghashi | 29-11-2026 20:00",
-      "url": "http://sessions.svuonline.org/files/2199607/BAIT_GMA205_C8_F25_S12_20261130195110185.lrec"
+      "url": "http://sessions.svuonline.org/files/2199607/BAIT_GMA205_C8_F25_S12_20261130195136998.lrec"
     },
     {
       "course": "GMA205 الاحتمالات والاحصاء",
@@ -2249,7 +2244,7 @@
     {
       "course": "GMA205 الاحتمالات والاحصاء",
       "title": "S11 | C4 | t_akazem | 29-11-2026 18:00",
-      "url": "http://sessions.svuonline.org/files/2199599/BAIT_GMA205_C4_F25_S11_20261129200217879.lrec"
+      "url": "http://sessions.svuonline.org/files/2199599/BAIT_GMA205_C4_F25_S11_20261129200546566.lrec"
     },
     {
       "course": "GMA205 الاحتمالات والاحصاء",
@@ -2354,7 +2349,7 @@
     {
       "course": "GMA205 الاحتمالات والاحصاء",
       "title": "S9 | C6 | t_maldwood | 07-12-2026 16:00",
-      "url": "http://sessions.svuonline.org/files/2207060/BAIT_GMA205_C6_F25_S9_2026120717553278.lrec"
+      "url": "http://sessions.svuonline.org/files/2207060/BAIT_GMA205_C6_F25_S9_20261207175554250.lrec"
     },
     {
       "course": "GMA205 الاحتمالات والاحصاء",
@@ -2384,7 +2379,7 @@
     {
       "course": "GMA205 الاحتمالات والاحصاء",
       "title": "S3 | C6 | t_maldwood | 12-10-2026 15:00",
-      "url": "http://sessions.svuonline.org/files/2173987/BAIT_GMA205_C6_F25_S3_20261012193218161.lrec"
+      "url": "http://sessions.svuonline.org/files/2173987/BAIT_GMA205_C6_F25_S3_20261012193238411.lrec"
     },
     {
       "course": "GMA205 الاحتمالات والاحصاء",
@@ -2419,7 +2414,7 @@
     {
       "course": "GMA205 الاحتمالات والاحصاء",
       "title": "S7 | C7 | t_maldwood | 16-11-2026 18:00",
-      "url": "http://sessions.svuonline.org/files/2195199/BAIT_GMA205_C7_F25_S7_20261116200044228.lrec"
+      "url": "http://sessions.svuonline.org/files/2195199/BAIT_GMA205_C7_F25_S7_20261116200056993.lrec"
     },
     {
       "course": "GMA205 الاحتمالات والاحصاء",
@@ -2489,7 +2484,7 @@
     {
       "course": "GDE101 الإلكترونيات رقمية",
       "title": "S4 | C18 | t_iasaad | 26-10-2026 11:00",
-      "url": "http://sessions.svuonline.org/files/2183376/BAIT_GDE101_C18_F25_S4_20261026145356715.lrec"
+      "url": "http://sessions.svuonline.org/files/2183376/BAIT_GDE101_C18_F25_S4_20261026145319653.lrec"
     },
     {
       "course": "GDE101 الإلكترونيات رقمية",
@@ -2499,7 +2494,7 @@
     {
       "course": "GDE101 الإلكترونيات رقمية",
       "title": "S2 | C18 | t_iasaad | 12-10-2026 11:00",
-      "url": "http://sessions.svuonline.org/files/2174878/BAIT_GDE101_C18_F25_S2_20261012145748958.lrec"
+      "url": "http://sessions.svuonline.org/files/2174878/BAIT_GDE101_C18_F25_S2_20261012145732208.lrec"
     },
     {
       "course": "GDE101 الإلكترونيات رقمية",
@@ -2514,17 +2509,17 @@
     {
       "course": "GDE101 الإلكترونيات رقمية",
       "title": "S11 | C19 | t_iasaad | 21-12-2026 06:00",
-      "url": "http://sessions.svuonline.org/files/2213006/BAIT_GDE101_C19_F25_S11_20261221081412421.lrec"
+      "url": "http://sessions.svuonline.org/files/2213006/BAIT_GDE101_C19_F25_S11_20261221080631671.lrec"
     },
     {
       "course": "GDE101 الإلكترونيات رقمية",
       "title": "S10 | C19 | t_iasaad | 07-12-2026 06:00",
-      "url": "http://sessions.svuonline.org/files/2206830/BAIT_GDE101_C19_F25_S10_20261207081458467.lrec"
+      "url": "http://sessions.svuonline.org/files/2206830/BAIT_GDE101_C19_F25_S10_20261207081530967.lrec"
     },
     {
       "course": "GDE101 الإلكترونيات رقمية",
       "title": "S9 | C19 | t_iasaad | 30-11-2026 06:00",
-      "url": "http://sessions.svuonline.org/files/2202836/BAIT_GDE101_C19_F25_S9_20261130080739418.lrec"
+      "url": "http://sessions.svuonline.org/files/2202836/BAIT_GDE101_C19_F25_S9_20261130080800105.lrec"
     },
     {
       "course": "GDE101 الإلكترونيات رقمية",
@@ -2654,7 +2649,7 @@
     {
       "course": "GDE101 الإلكترونيات رقمية",
       "title": "S3 | C10 | t_lsaleh | 14-10-2026 11:00",
-      "url": "http://sessions.svuonline.org/files/2176485/BAIT_GDE101_C10_F25_S3_20261014150319924.lrec"
+      "url": "http://sessions.svuonline.org/files/2176485/BAIT_GDE101_C10_F25_S3_20261014150206143.lrec"
     },
     {
       "course": "GDE101 الإلكترونيات رقمية",
@@ -2704,7 +2699,7 @@
     {
       "course": "GDE101 الإلكترونيات رقمية",
       "title": "S3 | C11 | t_lsaleh | 14-10-2026 13:00",
-      "url": "http://sessions.svuonline.org/files/2176519/BAIT_GDE101_C11_F25_S3_20261014165607971.lrec"
+      "url": "http://sessions.svuonline.org/files/2176519/BAIT_GDE101_C11_F25_S3_20261014165522721.lrec"
     },
     {
       "course": "GDE101 الإلكترونيات رقمية",
@@ -2749,7 +2744,7 @@
     {
       "course": "GDE101 الإلكترونيات رقمية",
       "title": "S3 | C15 | t_lsaleh | 14-10-2026 15:00",
-      "url": "http://sessions.svuonline.org/files/2176599/BAIT_GDE101_C15_F25_S3_20261014184741784.lrec"
+      "url": "http://sessions.svuonline.org/files/2176599/BAIT_GDE101_C15_F25_S3_20261014184836502.lrec"
     },
     {
       "course": "GDE101 الإلكترونيات رقمية",
@@ -2789,7 +2784,7 @@
     {
       "course": "GDE101 الإلكترونيات رقمية",
       "title": "S4 | C16 | t_lsaleh | 21-10-2026 17:00",
-      "url": "http://sessions.svuonline.org/files/2181191/BAIT_GDE101_C16_F25_S4_20261021205747258.lrec"
+      "url": "http://sessions.svuonline.org/files/2181191/BAIT_GDE101_C16_F25_S4_20261021205455445.lrec"
     },
     {
       "course": "GDE101 الإلكترونيات رقمية",
@@ -2839,7 +2834,7 @@
     {
       "course": "GDE101 الإلكترونيات رقمية",
       "title": "S3 | C8 | t_lsaleh | 11-10-2026 11:00",
-      "url": "http://sessions.svuonline.org/files/2174363/BAIT_GDE101_C8_F25_S3_20261011153242394.lrec"
+      "url": "http://sessions.svuonline.org/files/2174363/BAIT_GDE101_C8_F25_S3_20261011153113847.lrec"
     },
     {
       "course": "GDE101 الإلكترونيات رقمية",
@@ -2899,7 +2894,7 @@
     {
       "course": "GDE101 الإلكترونيات رقمية",
       "title": "S1 | C1 | t_mkallash | 27-09-2026 05:00",
-      "url": "http://sessions.svuonline.org/files/2166182/BAIT_GDE101_C1_F25_S1_20260927110612588.lrec"
+      "url": "http://sessions.svuonline.org/files/2166182/BAIT_GDE101_C1_F25_S1_20260927110605291.lrec"
     },
     {
       "course": "GDE101 الإلكترونيات رقمية",
@@ -2984,7 +2979,7 @@
     {
       "course": "GDE101 الإلكترونيات رقمية",
       "title": "S7 | C4 | t_mkallash | 02-11-2026 06:00",
-      "url": "http://sessions.svuonline.org/files/2188263/BAIT_GDE101_C4_F25_S7_2026110213170963.lrec"
+      "url": "http://sessions.svuonline.org/files/2188263/BAIT_GDE101_C4_F25_S7_20261102131639985.lrec"
     },
     {
       "course": "GDE101 الإلكترونيات رقمية",
@@ -3129,7 +3124,7 @@
     {
       "course": "GDE101 الإلكترونيات رقمية",
       "title": "S11 | C9 | t_mkallash | 02-12-2026 14:00",
-      "url": "http://sessions.svuonline.org/files/2204255/BAIT_GDE101_C9_F25_S11_20261203110019351.lrec"
+      "url": "http://sessions.svuonline.org/files/2204255/BAIT_GDE101_C9_F25_S11_20261203110012758.lrec"
     },
     {
       "course": "GDE101 الإلكترونيات رقمية",
@@ -3194,7 +3189,7 @@
     {
       "course": "GDE101 الإلكترونيات رقمية",
       "title": "S9 | C12 | t_mhamada | 23-11-2026 10:00",
-      "url": "http://sessions.svuonline.org/files/2196749/BAIT_GDE101_C12_F25_S9_2026112818223755.lrec"
+      "url": "http://sessions.svuonline.org/files/2196749/BAIT_GDE101_C12_F25_S9_20261128182231102.lrec"
     },
     {
       "course": "GDE101 الإلكترونيات رقمية",
@@ -3304,7 +3299,7 @@
     {
       "course": "GDE101 الإلكترونيات رقمية",
       "title": "S9 | C14 | t_mhamada | 22-11-2026 12:00",
-      "url": "http://sessions.svuonline.org/files/2196745/BAIT_GDE101_C14_F25_S9_20261128182148961.lrec"
+      "url": "http://sessions.svuonline.org/files/2196745/BAIT_GDE101_C14_F25_S9_20261128182155789.lrec"
     },
     {
       "course": "GDE101 الإلكترونيات رقمية",
@@ -3314,7 +3309,7 @@
     {
       "course": "GDE101 الإلكترونيات رقمية",
       "title": "S7 | C14 | t_mhamada | 08-11-2026 12:00",
-      "url": "http://sessions.svuonline.org/files/2191874/BAIT_GDE101_C14_F25_S7_20261108135942788.lrec"
+      "url": "http://sessions.svuonline.org/files/2191874/BAIT_GDE101_C14_F25_S7_20261108134332663.lrec"
     },
     {
       "course": "GDE101 الإلكترونيات رقمية",
@@ -3359,7 +3354,7 @@
     {
       "course": "GDE101 الإلكترونيات رقمية",
       "title": "S9 | C20 | t_mhamada | 23-11-2026 12:00",
-      "url": "http://sessions.svuonline.org/files/2196750/BAIT_GDE101_C20_F25_S9_20261128182306508.lrec"
+      "url": "http://sessions.svuonline.org/files/2196750/BAIT_GDE101_C20_F25_S9_20261128182312586.lrec"
     },
     {
       "course": "GDE101 الإلكترونيات رقمية",
@@ -3374,7 +3369,7 @@
     {
       "course": "GDE101 الإلكترونيات رقمية",
       "title": "S6 | C20 | t_mhamada | 02-11-2026 11:00",
-      "url": "http://sessions.svuonline.org/files/2184589/BAIT_GDE101_C20_F25_S6_20261102132607985.lrec"
+      "url": "http://sessions.svuonline.org/files/2184589/BAIT_GDE101_C20_F25_S6_20261102133724532.lrec"
     },
     {
       "course": "GDE101 الإلكترونيات رقمية",
@@ -3384,7 +3379,7 @@
     {
       "course": "GDE101 الإلكترونيات رقمية",
       "title": "S4 | C20 | t_mhamada | 19-10-2026 11:00",
-      "url": "http://sessions.svuonline.org/files/2176408/BAIT_GDE101_C20_F25_S4_20261019141214935.lrec"
+      "url": "http://sessions.svuonline.org/files/2176408/BAIT_GDE101_C20_F25_S4_20261019141159576.lrec"
     },
     {
       "course": "GDE101 الإلكترونيات رقمية",
@@ -3429,7 +3424,7 @@
     {
       "course": "GDE101 الإلكترونيات رقمية",
       "title": "S6 | C17 | t_mhalsibai | 01-11-2026 18:00",
-      "url": "http://sessions.svuonline.org/files/2188166/BAIT_GDE101_C17_F25_S6_2026110120491361.lrec"
+      "url": "http://sessions.svuonline.org/files/2188166/BAIT_GDE101_C17_F25_S6_20261101204602280.lrec"
     },
     {
       "course": "GDE101 الإلكترونيات رقمية",
@@ -3489,7 +3484,7 @@
     {
       "course": "GDE101 الإلكترونيات رقمية",
       "title": "S5 | C7 | t_mhalsibai | 25-10-2026 19:00",
-      "url": "http://sessions.svuonline.org/files/2183599/BAIT_GDE101_C7_F25_S5_20261025231744654.lrec"
+      "url": "http://sessions.svuonline.org/files/2183599/BAIT_GDE101_C7_F25_S5_20261025233310107.lrec"
     },
     {
       "course": "GDE101 الإلكترونيات رقمية",
@@ -3539,7 +3534,7 @@
     {
       "course": "ISE302 إدارة مشاريع تقانة المعلومات",
       "title": "S4 | C4 | t_maldwood | 21-10-2026 11:00",
-      "url": "http://sessions.svuonline.org/files/2180092/BAIT_ISE302_C4_F25_S4_20261021152046359.lrec"
+      "url": "http://sessions.svuonline.org/files/2180092/BAIT_ISE302_C4_F25_S4_20261021152030578.lrec"
     },
     {
       "course": "ISE302 إدارة مشاريع تقانة المعلومات",
@@ -3584,7 +3579,7 @@
     {
       "course": "ISE302 إدارة مشاريع تقانة المعلومات",
       "title": "S5 | C5 | t_maldwood | 28-10-2026 17:00",
-      "url": "http://sessions.svuonline.org/files/2185541/BAIT_ISE302_C5_F25_S5_20261028205646536.lrec"
+      "url": "http://sessions.svuonline.org/files/2185541/BAIT_ISE302_C5_F25_S5_2026102820563420.lrec"
     },
     {
       "course": "ISE302 إدارة مشاريع تقانة المعلومات",
@@ -3709,7 +3704,7 @@
     {
       "course": "ISE302 إدارة مشاريع تقانة المعلومات",
       "title": "S4 | C3 | t_skaraman | 02-11-2026 20:00",
-      "url": "http://sessions.svuonline.org/files/2188812/BAIT_ISE302_C3_F25_S4_20261103121834687.lrec"
+      "url": "http://sessions.svuonline.org/files/2188812/BAIT_ISE302_C3_F25_S4_20261103121407687.lrec"
     },
     {
       "course": "ISE302 إدارة مشاريع تقانة المعلومات",
@@ -3794,12 +3789,12 @@
     {
       "course": "INT305 أمن الشبكات والبنية التحتية المعلوماتية",
       "title": "S6 | C5 | t_amoustapha | 01-11-2026 16:00",
-      "url": "http://sessions.svuonline.org/files/2187945/BAIT_INT305_C5_F25_S6_20261102165416438.lrec"
+      "url": "http://sessions.svuonline.org/files/2187945/BAIT_INT305_C5_F25_S6_20261102165315454.lrec"
     },
     {
       "course": "INT305 أمن الشبكات والبنية التحتية المعلوماتية",
       "title": "S5 | C5 | t_amoustapha | 25-10-2026 15:00",
-      "url": "http://sessions.svuonline.org/files/2183455/BAIT_INT305_C5_F25_S5_20261025193158181.lrec"
+      "url": "http://sessions.svuonline.org/files/2183455/BAIT_INT305_C5_F25_S5_2026102519322488.lrec"
     },
     {
       "course": "INT305 أمن الشبكات والبنية التحتية المعلوماتية",
@@ -3944,7 +3939,7 @@
     {
       "course": "INT305 أمن الشبكات والبنية التحتية المعلوماتية",
       "title": "S9 | C4 | t_hkhalil | 03-12-2026 14:00",
-      "url": "http://sessions.svuonline.org/files/2205060/BAIT_INT305_C4_F25_S9_20261203163730461.7z"
+      "url": "http://sessions.svuonline.org/files/2205060/BAIT_INT305_C4_F25_S9_2026120316403124.7z"
     },
     {
       "course": "INT305 أمن الشبكات والبنية التحتية المعلوماتية",
@@ -3984,7 +3979,7 @@
     {
       "course": "INT305 أمن الشبكات والبنية التحتية المعلوماتية",
       "title": "S1 | C4 | t_hkhalil | 02-10-2026 17:00",
-      "url": "http://sessions.svuonline.org/files/2169210/BAIT_INT305_C4_F25_S1_20261002213625559.lrec"
+      "url": "http://sessions.svuonline.org/files/2169210/BAIT_INT305_C4_F25_S1_2026100221340012.lrec"
     },
     {
       "course": "BAC101 أسس المحاسبة",
@@ -4254,7 +4249,7 @@
     {
       "course": "BAC101 أسس المحاسبة",
       "title": "S14 | C15 | t_ialadi | 19-11-2026 14:00",
-      "url": "http://sessions.svuonline.org/files/2196996/BAIT_BAC101_C15_F25_S14_20261119180203402.lrec"
+      "url": "http://sessions.svuonline.org/files/2196996/BAIT_BAC101_C15_F25_S14_20261119180055293.lrec"
     },
     {
       "course": "BAC101 أسس المحاسبة",
@@ -4278,13 +4273,13 @@
     },
     {
       "course": "BAC101 أسس المحاسبة",
-      "title": "S6 | C15 | t_ialadi | 30-10-2026 17:00",
-      "url": "http://sessions.svuonline.org/files/2184920/BAIT_BAC101_C15_F25_S6_20261030195612227.lrec"
+      "title": "S7 | C15 | t_ialadi | 03-11-2026 18:00",
+      "url": "http://sessions.svuonline.org/files/2186973/BAIT_BAC101_C15_F25_S7_20261103195118682.lrec"
     },
     {
       "course": "BAC101 أسس المحاسبة",
-      "title": "S5 | C15 | t_ialadi | 27-10-2026 17:00",
-      "url": "http://sessions.svuonline.org/files/2182553/BAIT_BAC101_C15_F25_S5_20261027205750403.lrec"
+      "title": "S6 | C15 | t_ialadi | 30-10-2026 17:00",
+      "url": "http://sessions.svuonline.org/files/2184920/BAIT_BAC101_C15_F25_S6_20261030195612227.lrec"
     },
     {
       "course": "BAC101 أسس المحاسبة",
@@ -4384,7 +4379,7 @@
     {
       "course": "BAC101 أسس المحاسبة",
       "title": "S12 | C20 | t_ialadi | 23-11-2026 16:00",
-      "url": "http://sessions.svuonline.org/files/2198219/BAIT_BAC101_C20_F25_S12_20261123180022279.lrec"
+      "url": "http://sessions.svuonline.org/files/2198219/BAIT_BAC101_C20_F25_S12_20261123175804200.lrec"
     },
     {
       "course": "BAC101 أسس المحاسبة",
@@ -4424,7 +4419,7 @@
     {
       "course": "BAC101 أسس المحاسبة",
       "title": "S4 | C20 | t_ialadi | 22-10-2026 15:00",
-      "url": "http://sessions.svuonline.org/files/2179967/BAIT_BAC101_C20_F25_S4_20261022191213912.lrec"
+      "url": "http://sessions.svuonline.org/files/2179967/BAIT_BAC101_C20_F25_S4_2026102219094999.lrec"
     },
     {
       "course": "BAC101 أسس المحاسبة",
@@ -4579,7 +4574,7 @@
     {
       "course": "BAC101 أسس المحاسبة",
       "title": "S9 | C12 | t_mbannoud | 01-11-2026 12:00",
-      "url": "http://sessions.svuonline.org/files/2187885/BAIT_BAC101_C12_F25_S9_20261101135531625.lrec"
+      "url": "http://sessions.svuonline.org/files/2187885/BAIT_BAC101_C12_F25_S9_20261101135510281.lrec"
     },
     {
       "course": "BAC101 أسس المحاسبة",
@@ -4589,7 +4584,7 @@
     {
       "course": "BAC101 أسس المحاسبة",
       "title": "S7 | C12 | t_mbannoud | 25-10-2026 11:00",
-      "url": "http://sessions.svuonline.org/files/2181939/BAIT_BAC101_C12_F25_S7_20261025145931556.lrec"
+      "url": "http://sessions.svuonline.org/files/2181939/BAIT_BAC101_C12_F25_S7_20261025145939431.lrec"
     },
     {
       "course": "BAC101 أسس المحاسبة",
@@ -4604,12 +4599,12 @@
     {
       "course": "BAC101 أسس المحاسبة",
       "title": "S4 | C12 | t_mbannoud | 12-10-2026 09:00",
-      "url": "http://sessions.svuonline.org/files/2174592/BAIT_BAC101_C12_F25_S4_20261012132902903.lrec"
+      "url": "http://sessions.svuonline.org/files/2174592/BAIT_BAC101_C12_F25_S4_20261012133213888.lrec"
     },
     {
       "course": "BAC101 أسس المحاسبة",
       "title": "S2 | C12 | t_mbannoud | 04-10-2026 11:00",
-      "url": "http://sessions.svuonline.org/files/2169874/BAIT_BAC101_C12_F25_S2_20261004145719901.lrec"
+      "url": "http://sessions.svuonline.org/files/2169874/BAIT_BAC101_C12_F25_S2_20261004145729495.lrec"
     },
     {
       "course": "BAC101 أسس المحاسبة",
@@ -4649,12 +4644,12 @@
     {
       "course": "BAC101 أسس المحاسبة",
       "title": "S6 | C13 | t_oalkhayat | 04-11-2026 14:00",
-      "url": "http://sessions.svuonline.org/files/2189813/BAIT_BAC101_C13_F25_S6_20261104233114367.lrec"
+      "url": "http://sessions.svuonline.org/files/2189813/BAIT_BAC101_C13_F25_S6_20261104233512961.lrec"
     },
     {
       "course": "BAC101 أسس المحاسبة",
       "title": "S5 | C13 | t_oalkhayat | 28-10-2026 15:00",
-      "url": "http://sessions.svuonline.org/files/2185694/BAIT_BAC101_C13_F25_S5_20261104231855727.lrec"
+      "url": "http://sessions.svuonline.org/files/2185694/BAIT_BAC101_C13_F25_S5_20261104231804555.lrec"
     },
     {
       "course": "BAC101 أسس المحاسبة",
@@ -4664,7 +4659,7 @@
     {
       "course": "BAC101 أسس المحاسبة",
       "title": "S3 | C13 | t_oalkhayat | 14-10-2026 15:00",
-      "url": "http://sessions.svuonline.org/files/2176665/BAIT_BAC101_C13_F25_S3_20261018232049643.lrec"
+      "url": "http://sessions.svuonline.org/files/2176665/BAIT_BAC101_C13_F25_S3_20261018232116518.lrec"
     },
     {
       "course": "BAC101 أسس المحاسبة",
@@ -4714,7 +4709,7 @@
     {
       "course": "BAC101 أسس المحاسبة",
       "title": "S5 | C14 | t_oalkhayat | 28-10-2026 17:00",
-      "url": "http://sessions.svuonline.org/files/2185695/BAIT_BAC101_C14_F25_S5_20261104232753305.lrec"
+      "url": "http://sessions.svuonline.org/files/2185695/BAIT_BAC101_C14_F25_S5_20261104232855758.lrec"
     },
     {
       "course": "BAC101 أسس المحاسبة",
@@ -4784,7 +4779,7 @@
     {
       "course": "BAC101 أسس المحاسبة",
       "title": "S1 | C4 | t_obitar | 03-10-2026 17:00",
-      "url": "http://sessions.svuonline.org/files/2169996/BAIT_BAC101_C4_F25_S1_20261003210324867.lrec"
+      "url": "http://sessions.svuonline.org/files/2169996/BAIT_BAC101_C4_F25_S1_20261003210506961.lrec"
     },
     {
       "course": "BAC101 أسس المحاسبة",
@@ -4859,12 +4854,12 @@
     {
       "course": "BAC101 أسس المحاسبة",
       "title": "S7 | C17 | t_ralghussein | 10-11-2026 20:00",
-      "url": "http://sessions.svuonline.org/files/2190257/BAIT_BAC101_C17_F25_S7_20261110221516236.lrec"
+      "url": "http://sessions.svuonline.org/files/2190257/BAIT_BAC101_C17_F25_S7_20261110221744221.lrec"
     },
     {
       "course": "BAC101 أسس المحاسبة",
       "title": "S6 | C17 | t_ralghussein | 03-11-2026 19:00",
-      "url": "http://sessions.svuonline.org/files/2186403/BAIT_BAC101_C17_F25_S6_20261103230300925.lrec"
+      "url": "http://sessions.svuonline.org/files/2186403/BAIT_BAC101_C17_F25_S6_2026110322232026.lrec"
     },
     {
       "course": "BAC101 أسس المحاسبة",
@@ -4924,7 +4919,7 @@
     {
       "course": "BAC101 أسس المحاسبة",
       "title": "S4 | C18 | t_ralghussein | 22-10-2026 19:00",
-      "url": "http://sessions.svuonline.org/files/2177168/BAIT_BAC101_C18_F25_S4_20261022231252190.lrec"
+      "url": "http://sessions.svuonline.org/files/2177168/BAIT_BAC101_C18_F25_S4_20261022231230252.lrec"
     },
     {
       "course": "BAC101 أسس المحاسبة",
@@ -5039,7 +5034,7 @@
     {
       "course": "BAC101 أسس المحاسبة",
       "title": "S2 | C7 | t_sjari | 03-10-2026 07:00",
-      "url": "http://sessions.svuonline.org/files/2169160/BAIT_BAC101_C7_F25_S2_20261003113201704.lrec"
+      "url": "http://sessions.svuonline.org/files/2169160/BAIT_BAC101_C7_F25_S2_20261003112801329.lrec"
     },
     {
       "course": "BAC101 أسس المحاسبة",
@@ -5379,7 +5374,7 @@
     {
       "course": "BMN202 مدخل إلى التسويق",
       "title": "S3 | C2 | t_lalmaarry | 15-10-2026 07:00",
-      "url": "http://sessions.svuonline.org/files/2177076/BAIT_BMN202_C2_F25_S3_20261015122133225.lrec"
+      "url": "http://sessions.svuonline.org/files/2177076/BAIT_BMN202_C2_F25_S3_20261015122058912.lrec"
     },
     {
       "course": "BMN202 مدخل إلى التسويق",
@@ -5424,7 +5419,7 @@
     {
       "course": "BMN202 مدخل إلى التسويق",
       "title": "S3 | C4 | t_lalmaarry | 17-10-2026 09:00",
-      "url": "http://sessions.svuonline.org/files/2178402/BAIT_BMN202_C4_F25_S3_20261017135853206.lrec"
+      "url": "http://sessions.svuonline.org/files/2178402/BAIT_BMN202_C4_F25_S3_20261017124933159.lrec"
     },
     {
       "course": "BMN202 مدخل إلى التسويق",
@@ -5449,7 +5444,7 @@
     {
       "course": "BMN202 مدخل إلى التسويق",
       "title": "S7 | C6 | t_lalmaarry | 14-11-2026 08:00",
-      "url": "http://sessions.svuonline.org/files/2195079/BAIT_BMN202_C6_F25_S7_20261114102208439.lrec"
+      "url": "http://sessions.svuonline.org/files/2195079/BAIT_BMN202_C6_F25_S7_20261114102132533.lrec"
     },
     {
       "course": "BMN202 مدخل إلى التسويق",
@@ -5469,7 +5464,7 @@
     {
       "course": "BMN202 مدخل إلى التسويق",
       "title": "S3 | C6 | t_lalmaarry | 17-10-2026 07:00",
-      "url": "http://sessions.svuonline.org/files/2178403/BAIT_BMN202_C6_F25_S3_20261017110207144.lrec"
+      "url": "http://sessions.svuonline.org/files/2178403/BAIT_BMN202_C6_F25_S3_20261017120750581.lrec"
     },
     {
       "course": "BMN202 مدخل إلى التسويق",
@@ -5784,7 +5779,7 @@
     {
       "course": "BFB305 الخدمات المصرفيّة",
       "title": "S6 | C1 | t_fabbas | 03-11-2026 18:00",
-      "url": "http://sessions.svuonline.org/files/2189323/BAIT_BFB305_C1_F25_S6_20261103201342432.lrec"
+      "url": "http://sessions.svuonline.org/files/2189323/BAIT_BFB305_C1_F25_S6_20261103201935791.lrec"
     },
     {
       "course": "BFB305 الخدمات المصرفيّة",
@@ -5929,7 +5924,7 @@
     {
       "course": "BFB305 الخدمات المصرفيّة",
       "title": "S9 | C3 | t_msaker | 23-11-2026 06:00",
-      "url": "http://sessions.svuonline.org/files/2199298/BAIT_BFB305_C3_F25_S9_20261123203459872.lrec"
+      "url": "http://sessions.svuonline.org/files/2199298/BAIT_BFB305_C3_F25_S9_2026112320361275.lrec"
     },
     {
       "course": "BFB305 الخدمات المصرفيّة",
@@ -5954,7 +5949,7 @@
     {
       "course": "BFB305 الخدمات المصرفيّة",
       "title": "S4 | C3 | t_msaker | 20-10-2026 11:00",
-      "url": "http://sessions.svuonline.org/files/2180350/BAIT_BFB305_C3_F25_S4_20261020150429978.lrec"
+      "url": "http://sessions.svuonline.org/files/2180350/BAIT_BFB305_C3_F25_S4_20261020150349900.lrec"
     },
     {
       "course": "BFB305 الخدمات المصرفيّة",
@@ -5974,7 +5969,7 @@
     {
       "course": "BFB305 الخدمات المصرفيّة",
       "title": "S9 | C5 | t_msaker | 23-11-2026 08:00",
-      "url": "http://sessions.svuonline.org/files/2199376/BAIT_BFB305_C5_F25_S9_20261123202626357.lrec"
+      "url": "http://sessions.svuonline.org/files/2199376/BAIT_BFB305_C5_F25_S9_2026112320265644.lrec"
     },
     {
       "course": "BFB305 الخدمات المصرفيّة",
@@ -5989,7 +5984,7 @@
     {
       "course": "BFB305 الخدمات المصرفيّة",
       "title": "S6 | C5 | t_msaker | 03-11-2026 10:00",
-      "url": "http://sessions.svuonline.org/files/2189102/BAIT_BFB305_C5_F25_S6_20261103115812890.lrec"
+      "url": "http://sessions.svuonline.org/files/2189102/BAIT_BFB305_C5_F25_S6_20261103115606468.lrec"
     },
     {
       "course": "BFB305 الخدمات المصرفيّة",
@@ -5999,7 +5994,7 @@
     {
       "course": "BFB305 الخدمات المصرفيّة",
       "title": "S4 | C5 | t_msaker | 20-10-2026 09:00",
-      "url": "http://sessions.svuonline.org/files/2180288/BAIT_BFB305_C5_F25_S4_20261020130748499.lrec"
+      "url": "http://sessions.svuonline.org/files/2180288/BAIT_BFB305_C5_F25_S4_20261020132945624.lrec"
     },
     {
       "course": "BFB305 الخدمات المصرفيّة",
